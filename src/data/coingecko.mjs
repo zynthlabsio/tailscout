@@ -3,9 +3,10 @@
 // the raw responses through src/data/normalize.mjs.
 //
 // Transport, in order:
-//   1. COINGECKO_API_KEY env var -> direct HTTPS to api.coingecko.com with
-//      the key in the x-cg-demo-api-key header. The key is read from the
-//      environment at call time and never logged or written to disk.
+//   1. COINGECKO_API_KEY env var (or the local Analyst key file outside
+//      this repo) -> direct HTTPS to api.coingecko.com with the key in
+//      the x-cg-demo-api-key header. The key is read at call time and
+//      never logged, committed, or written into this repo.
 //   2. Fallback: the Muse CoinGecko connector helper
 //      (~/workspace/custom-connectors/custom.coingecko/bin/coingecko_api.py),
 //      invoked as `raw --path <path> --params <json>`. The helper attaches
@@ -124,8 +125,21 @@ function fetchViaHelper(path, params) {
   });
 }
 
+const ANALYST_KEY_FILE =
+  "/home/hatch/workspace/longtail/coingecko-analyst-key.txt";
+
+async function resolveApiKey() {
+  if (process.env.COINGECKO_API_KEY) return process.env.COINGECKO_API_KEY;
+  try {
+    const k = (await readFile(ANALYST_KEY_FILE, "utf8")).trim();
+    return k || undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 async function fetchLive(path, params) {
-  const apiKey = process.env.COINGECKO_API_KEY;
+  const apiKey = await resolveApiKey();
   let lastErr;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     await pace();
