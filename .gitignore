@@ -4,7 +4,7 @@
 *.keypair.json
 
 # Runtime data
-data/
-dist/
+/data/
+/dist/
 node_modules/
 *.log
