@@ -1,0 +1,15 @@
+{
+  "name": "tailscout",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TailScout — an autonomous research agent for the long tail of Solana tokens (CoinGecko API x Superteam Long Tail hackathon, AI agents track).",
+  "scripts": {
+    "cycle": "node scripts/run-cycle.mjs",
+    "demo-data": "node scripts/run-cycle.mjs --fixture"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0"
+  },
+  "license": "MIT"
+}

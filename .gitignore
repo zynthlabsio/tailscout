@@ -1,0 +1,10 @@
+# Secrets — never commit (a leaked API key disqualifies the hackathon entry)
+.env
+.keys/
+*.keypair.json
+
+# Runtime data
+data/
+dist/
+node_modules/
+*.log
