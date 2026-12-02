@@ -1,0 +1,250 @@
+{
+  "fetchedAt": 1796199299152,
+  "path": "/onchain/networks/solana/tokens/multi/5oZ5jjDobpVEvb51ABCwL6CbH9UNLGCyTmwA19jFpump,29fsPG1F1W9ZPSH7ziCa9PjJgmau9kaCGKzhxXZNpump,6rgXnqx7YJhXgWTANcaTouafvgD738b1CJKtUom3pump,ArA9PNEDb5rwgaaxRzVYVcDDRXEbnMU37U1F8Cg8zYTP,Bs5nMhYb4fkvs2wwEpMRQv5Aq8TaHTc9RogWbr3mqbB7,GtaU3Kzxtq6RJCqgpwEiFDL6bqSTHVGmXVoPVHUDpump,89QXaz5HWjXY21cqjFybTQuwZwYpgfjpMKQosovh5Lsm",
+  "params": {},
+  "response": {
+    "data": [
+      {
+        "id": "solana_5oZ5jjDobpVEvb51ABCwL6CbH9UNLGCyTmwA19jFpump",
+        "type": "token",
+        "attributes": {
+          "address": "5oZ5jjDobpVEvb51ABCwL6CbH9UNLGCyTmwA19jFpump",
+          "name": "STENKS",
+          "symbol": "STENKS",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/m8ufqv1qubbperaaz3pe2iojs5w7",
+          "coingecko_coin_id": null,
+          "total_supply": null,
+          "normalized_total_supply": "0.0",
+          "price_usd": "0.000004383250722",
+          "fdv_usd": null,
+          "total_reserve_in_usd": "3466.98696709220522651665548336",
+          "volume_usd": {
+            "h24": "23.5451033723"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": 0.27,
+            "completed": false,
+            "completed_at": null,
+            "migrated_destination_pool_address": null
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_423vBX9bYijzEj5NrWunP7XLvYy9bdthaR7absAXnoke",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_29fsPG1F1W9ZPSH7ziCa9PjJgmau9kaCGKzhxXZNpump",
+        "type": "token",
+        "attributes": {
+          "address": "29fsPG1F1W9ZPSH7ziCa9PjJgmau9kaCGKzhxXZNpump",
+          "name": "goku coin",
+          "symbol": "sol",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/gj7bc5yi2wc6aj9cd64ycp048cj5",
+          "coingecko_coin_id": null,
+          "total_supply": null,
+          "normalized_total_supply": "0.0",
+          "price_usd": "0.0000006979422553",
+          "fdv_usd": null,
+          "total_reserve_in_usd": "557.276279342086763348146924288",
+          "volume_usd": {
+            "h24": "82.0294426013"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": -0.82,
+            "completed": false,
+            "completed_at": null,
+            "migrated_destination_pool_address": null
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_2ovDWoYi9Q5VUD8zUMt6rkx9EZE5J7ggLNwDEZRMFrGv",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_6rgXnqx7YJhXgWTANcaTouafvgD738b1CJKtUom3pump",
+        "type": "token",
+        "attributes": {
+          "address": "6rgXnqx7YJhXgWTANcaTouafvgD738b1CJKtUom3pump",
+          "name": "HOKAGE INU",
+          "symbol": "HOKAGE",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/qbwnbkrtlgf8whnpzod6r6i1k7sj",
+          "coingecko_coin_id": null,
+          "total_supply": null,
+          "normalized_total_supply": "0.0",
+          "price_usd": "0.000001124511245",
+          "fdv_usd": null,
+          "total_reserve_in_usd": "891.91334277392607174058857565",
+          "volume_usd": {
+            "h24": "26.4763451667"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": -0.01,
+            "completed": false,
+            "completed_at": null,
+            "migrated_destination_pool_address": null
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_GVsCqPk8RVSqNXsMEF2YobXh1gKDCDuC732wBaxgRWAq",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_ArA9PNEDb5rwgaaxRzVYVcDDRXEbnMU37U1F8Cg8zYTP",
+        "type": "token",
+        "attributes": {
+          "address": "ArA9PNEDb5rwgaaxRzVYVcDDRXEbnMU37U1F8Cg8zYTP",
+          "name": "Jellykit",
+          "symbol": "Jellykit",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/khsa00hl69fgi1d8cuxa4jjbrq1f",
+          "coingecko_coin_id": null,
+          "total_supply": null,
+          "normalized_total_supply": "0.0",
+          "price_usd": "0.03321536114",
+          "fdv_usd": null,
+          "total_reserve_in_usd": "586.7462203929028581849744",
+          "volume_usd": {
+            "h24": "146.8328163005"
+          },
+          "market_cap_usd": null
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_ERvN5cTwFLws5wamFDZMDp8uNqavf3az68QajfwMAZxZ",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_Bs5nMhYb4fkvs2wwEpMRQv5Aq8TaHTc9RogWbr3mqbB7",
+        "type": "token",
+        "attributes": {
+          "address": "Bs5nMhYb4fkvs2wwEpMRQv5Aq8TaHTc9RogWbr3mqbB7",
+          "name": "Emberfall",
+          "symbol": "EMBER",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/pwqi6xvx37di8dy0h60cpowulnr8",
+          "coingecko_coin_id": null,
+          "total_supply": null,
+          "normalized_total_supply": "0.0",
+          "price_usd": "0.00006880833481",
+          "fdv_usd": null,
+          "total_reserve_in_usd": "55037.8111297504199432825825232",
+          "volume_usd": {
+            "h24": "53893.0077336349"
+          },
+          "market_cap_usd": null
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_GBoZGBjJUuvKhU35LT8qnxSmprammdiS1TuutuLKkduY",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_GtaU3Kzxtq6RJCqgpwEiFDL6bqSTHVGmXVoPVHUDpump",
+        "type": "token",
+        "attributes": {
+          "address": "GtaU3Kzxtq6RJCqgpwEiFDL6bqSTHVGmXVoPVHUDpump",
+          "name": "just a yellbag",
+          "symbol": "yellbag",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/ypj50jlyhhmirddg9xpmzk43w4y2",
+          "coingecko_coin_id": null,
+          "total_supply": null,
+          "normalized_total_supply": "0.0",
+          "price_usd": "0.0000001316263894",
+          "fdv_usd": null,
+          "total_reserve_in_usd": "169.7339817443606840779464594",
+          "volume_usd": {
+            "h24": "1508.2659582134"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": -49.95,
+            "completed": false,
+            "completed_at": null,
+            "migrated_destination_pool_address": null
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_93JBHG9YdkQAYDqW2R9tgyCkXMbMj3TkoB2YF1L6nXpj",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_89QXaz5HWjXY21cqjFybTQuwZwYpgfjpMKQosovh5Lsm",
+        "type": "token",
+        "attributes": {
+          "address": "89QXaz5HWjXY21cqjFybTQuwZwYpgfjpMKQosovh5Lsm",
+          "name": "Warren Buffett",
+          "symbol": "Buffett",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/pbmbsj2jty8n33s8jtzbheju932v",
+          "coingecko_coin_id": null,
+          "total_supply": null,
+          "normalized_total_supply": "0.0",
+          "price_usd": "0.00001693940096",
+          "fdv_usd": null,
+          "total_reserve_in_usd": "15281.9692062497394507880956148",
+          "volume_usd": {
+            "h24": "959.2630150699"
+          },
+          "market_cap_usd": null
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_9wMPnxtv1nR2iKPMgyWaUuTb5P4AKRv1Lbb2dtD4jyHB",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
