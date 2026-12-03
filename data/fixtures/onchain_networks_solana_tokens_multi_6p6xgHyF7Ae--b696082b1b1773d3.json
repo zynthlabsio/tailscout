@@ -1,0 +1,1065 @@
+{
+  "fetchedAt": 1796258380749,
+  "path": "/onchain/networks/solana/tokens/multi/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN,CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp,Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk,SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb,5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2,Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump,4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R,9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump,6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx,DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP,2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM,9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump,4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump,Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr,DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump,9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump,F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4,5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8,5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6,9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump,B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump,As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump,Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x,zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor,38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump,Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump,BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad,HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+  "params": {},
+  "response": {
+    "data": [
+      {
+        "id": "solana_6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+        "type": "token",
+        "attributes": {
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "name": "OFFICIAL TRUMP",
+          "symbol": "TRUMP",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+          "coingecko_coin_id": "official-trump",
+          "total_supply": "999998723948681.0",
+          "normalized_total_supply": "999998723.948681",
+          "price_usd": "0.7688872251",
+          "fdv_usd": "768886243.936852",
+          "total_reserve_in_usd": "4348154.926055976612963989423005154033876331224475978868869756092201117232487523259835424",
+          "volume_usd": {
+            "h24": "3140951.64300302"
+          },
+          "market_cap_usd": "225951378.486117"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+        "type": "token",
+        "attributes": {
+          "address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+          "name": "Collector Crypt",
+          "symbol": "CARDS",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539",
+          "coingecko_coin_id": "collector-crypt",
+          "total_supply": "1972174641577920.0",
+          "normalized_total_supply": "1972174641.57792",
+          "price_usd": "0.1668260662",
+          "fdv_usd": "329010137.37151",
+          "total_reserve_in_usd": "4179900.8371070982376968650363",
+          "volume_usd": {
+            "h24": "1297845.71593899"
+          },
+          "market_cap_usd": "148555517.637001"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+        "type": "token",
+        "attributes": {
+          "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+          "name": "USELESS COIN",
+          "symbol": "USELESS",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
+          "coingecko_coin_id": "useless-3",
+          "total_supply": "999077489408434.0",
+          "normalized_total_supply": "999077489.408434",
+          "price_usd": "0.09789138879",
+          "fdv_usd": "97801082.9492409",
+          "total_reserve_in_usd": "2452487.92868507307655607795553753571536313378077738422225343207630437525156",
+          "volume_usd": {
+            "h24": "3176895.38508354"
+          },
+          "market_cap_usd": "97885550.7475379"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "type": "token",
+        "attributes": {
+          "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+          "name": "SpaceX - Backpack Securities",
+          "symbol": "SPCX",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
+          "coingecko_coin_id": "spacex-backpack-securities",
+          "total_supply": "107718147158.0",
+          "normalized_total_supply": "107718.147158",
+          "price_usd": "138.0798024126",
+          "fdv_usd": "14873700.4758259",
+          "total_reserve_in_usd": "4293965.915031528677097316",
+          "volume_usd": {
+            "h24": "15465349.1676994"
+          },
+          "market_cap_usd": "14873700.4758259"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+        "type": "token",
+        "attributes": {
+          "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+          "name": "TROLL",
+          "symbol": "TROLL",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/55282/large/Untitled_design.png?1777015928",
+          "coingecko_coin_id": "troll-2",
+          "total_supply": "998742596277684.0",
+          "normalized_total_supply": "998742596.277684",
+          "price_usd": "0.02342336073",
+          "fdv_usd": "23393908.1107495",
+          "total_reserve_in_usd": "1216965.542524221784757778326872751613998415002801657014009696665321198786372",
+          "volume_usd": {
+            "h24": "730595.405201606"
+          },
+          "market_cap_usd": "23393908.1107495"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+        "type": "token",
+        "attributes": {
+          "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+          "name": "Catecoin",
+          "symbol": "CATE",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/a0g5k3pvfiamtkx7olvnchrdsa4e",
+          "coingecko_coin_id": null,
+          "total_supply": "964139278134401.0",
+          "normalized_total_supply": "964139278.134401",
+          "price_usd": "0.02097734281",
+          "fdv_usd": "20225080.1499921",
+          "total_reserve_in_usd": "905269.93887698126295261010871",
+          "volume_usd": {
+            "h24": "1270357.72285027"
+          },
+          "market_cap_usd": "20230055.901666",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-07-26T16:32:45.000Z",
+            "migrated_destination_pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+        "type": "token",
+        "attributes": {
+          "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "name": "Raydium",
+          "symbol": "RAY",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
+          "coingecko_coin_id": "raydium",
+          "total_supply": "554997257616626.0",
+          "normalized_total_supply": "554997257.616626",
+          "price_usd": "1.3190948972",
+          "fdv_usd": "732094050.484235",
+          "total_reserve_in_usd": "7461430.267566396981050901013848336134763610371572305489044838885168560207100331480796940510133",
+          "volume_usd": {
+            "h24": "3842512.77356172"
+          },
+          "market_cap_usd": "356107470.501133"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+        "type": "token",
+        "attributes": {
+          "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+          "name": "The Black Bull",
+          "symbol": "ANSEM",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102174035/large/IMG_9497.jpeg?1782005339",
+          "coingecko_coin_id": "the-black-bull",
+          "total_supply": "997351325011223.0",
+          "normalized_total_supply": "997351325.011223",
+          "price_usd": "0.0181368068",
+          "fdv_usd": "18088768.2909545",
+          "total_reserve_in_usd": "622573.535445532958211762442545",
+          "volume_usd": {
+            "h24": "811515.522690512"
+          },
+          "market_cap_usd": "18088972.8931549",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-06-16T21:05:48.000Z",
+            "migrated_destination_pool_address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "type": "token",
+        "attributes": {
+          "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+          "name": "STONK",
+          "symbol": "STONK",
+          "decimals": 9,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+          "coingecko_coin_id": "stonk-3",
+          "total_supply": "764567834205939005.0",
+          "normalized_total_supply": "764567834.205939",
+          "price_usd": "0.06301232748",
+          "fdv_usd": "48177198.7499161",
+          "total_reserve_in_usd": "2749040.515481424005653655943819234",
+          "volume_usd": {
+            "h24": "20841947.3393052"
+          },
+          "market_cap_usd": "48210999.418983"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+        "type": "token",
+        "attributes": {
+          "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+          "name": "Super Inu",
+          "symbol": "SI",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102178943/large/q628w8jis4oj4kojo982rwo68rje.?1790746669",
+          "coingecko_coin_id": "super-inu-2",
+          "total_supply": "994142764451611.0",
+          "normalized_total_supply": "994142764.451611",
+          "price_usd": "0.01940900692",
+          "fdv_usd": "19295323.7918305",
+          "total_reserve_in_usd": "380088.28724873932988639861677",
+          "volume_usd": {
+            "h24": "3055514.00904211"
+          },
+          "market_cap_usd": "19295323.7918305",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-09-21T15:45:00.000Z",
+            "migrated_destination_pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "type": "token",
+        "attributes": {
+          "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+          "name": "Claudia",
+          "symbol": "CLAUDIA",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
+          "coingecko_coin_id": "claudia-2",
+          "total_supply": "946211902285075.0",
+          "normalized_total_supply": "946211902.285075",
+          "price_usd": "0.01280310061",
+          "fdv_usd": "12114446.1795607",
+          "total_reserve_in_usd": "408835.298062483486350710967521",
+          "volume_usd": {
+            "h24": "4441824.95048513"
+          },
+          "market_cap_usd": "12114446.1795607",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-10-07T01:44:30.000Z",
+            "migrated_destination_pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+        "type": "token",
+        "attributes": {
+          "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+          "name": "DogWifJob",
+          "symbol": "JOB",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102179816/large/dogwifjob.jpg?1793164905",
+          "coingecko_coin_id": "dogwifjob",
+          "total_supply": "974099706355816.0",
+          "normalized_total_supply": "974099706.355816",
+          "price_usd": "0.006073078225",
+          "fdv_usd": "5915783.71569175",
+          "total_reserve_in_usd": "142251.51704373407431108219278",
+          "volume_usd": {
+            "h24": "1676988.49569839"
+          },
+          "market_cap_usd": "5915795.04589482",
+          "launchpad_details": {
+            "graduation_percentage": null,
+            "completed": false,
+            "completed_at": null,
+            "migrated_destination_pool_address": null
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+        "type": "token",
+        "attributes": {
+          "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+          "name": "ni hao cat",
+          "symbol": "mihao",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180225/large/g1i6vgqt2s0oe4tclnb3j8zbg8jz.?1794394690",
+          "coingecko_coin_id": "ni-hao-cat-2",
+          "total_supply": "940794868976116.0",
+          "normalized_total_supply": "940794868.976116",
+          "price_usd": "0.004122038348",
+          "fdv_usd": "3877992.52718326",
+          "total_reserve_in_usd": "307046.143552528420188268411343",
+          "volume_usd": {
+            "h24": "1196837.14981201"
+          },
+          "market_cap_usd": "3877993.73217614",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-10-25T16:43:14.000Z",
+            "migrated_destination_pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+        "type": "token",
+        "attributes": {
+          "address": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+          "name": "FLOAT",
+          "symbol": "FLOAT",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102179914/large/b8o2ikjsmltstd4cpe8dd88pfdk1.?1793346521",
+          "coingecko_coin_id": "float",
+          "total_supply": "825823583186817.0",
+          "normalized_total_supply": "825823583.186817",
+          "price_usd": "0.00196812637",
+          "fdv_usd": "1625325.17123516",
+          "total_reserve_in_usd": "156781.291463423278848860535688",
+          "volume_usd": {
+            "h24": "508434.673972898"
+          },
+          "market_cap_usd": "1625325.17123516",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-10-28T22:15:43.000Z",
+            "migrated_destination_pool_address": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+        "type": "token",
+        "attributes": {
+          "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+          "name": "Cartoon Money",
+          "symbol": "CBUCKS",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102179502/large/678EE431-2780-4460-84CE-2DA090A974B6_%281%29.jpeg?1791957341",
+          "coingecko_coin_id": "cartoon-money",
+          "total_supply": "942393008079463.0",
+          "normalized_total_supply": "942393008.079463",
+          "price_usd": "0.003617513531",
+          "fdv_usd": "3409119.4584707",
+          "total_reserve_in_usd": "110980.473921813640031872847619",
+          "volume_usd": {
+            "h24": "283282.699754806"
+          },
+          "market_cap_usd": "3409119.4584707",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-10-06T18:29:54.000Z",
+            "migrated_destination_pool_address": "B4Cp45PGifVM5FAXfh6AeV8QZ3eUNQnqGBw7KuC7MHnB"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_B4Cp45PGifVM5FAXfh6AeV8QZ3eUNQnqGBw7KuC7MHnB",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "type": "token",
+        "attributes": {
+          "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+          "name": "Bonk",
+          "symbol": "Bonk",
+          "decimals": 5,
+          "image_url": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+          "coingecko_coin_id": "bonk",
+          "total_supply": "8799426389390704954.0",
+          "normalized_total_supply": "87994263893907.0",
+          "price_usd": "0.000002102531384",
+          "fdv_usd": "185010701.413102",
+          "total_reserve_in_usd": "1413248.16033171751122163918621027468185675620864833264064222158768546667951603591566088398640539766736102256677688529329245849396059648534626828",
+          "volume_usd": {
+            "h24": "8399564.99996283"
+          },
+          "market_cap_usd": "185010701.413095"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+        "type": "token",
+        "attributes": {
+          "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+          "name": "Wojak",
+          "symbol": "WOJAK",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/70552/large/o6zl61yh9k32fu3rimuoe4sxlfeq.?1762469550",
+          "coingecko_coin_id": "wojak-4",
+          "total_supply": "999833078905632.0",
+          "normalized_total_supply": "999833078.905632",
+          "price_usd": "0.001034872131",
+          "fdv_usd": "1034699.38914643",
+          "total_reserve_in_usd": "226038.912791615422008669609366035111416063520235345591137965837590196823952",
+          "volume_usd": {
+            "h24": "85636.0422526303"
+          },
+          "market_cap_usd": "1034699.38914643",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2025-11-03T20:41:29.000Z",
+            "migrated_destination_pool_address": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+        "type": "token",
+        "attributes": {
+          "address": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+          "name": "DacityCoin",
+          "symbol": "DCTY",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180382/large/dacity.jpg?1795304644",
+          "coingecko_coin_id": "dacitycoin",
+          "total_supply": "945591337447888.0",
+          "normalized_total_supply": "945591337.447888",
+          "price_usd": "0.00121531072",
+          "fdv_usd": "1149187.28952569",
+          "total_reserve_in_usd": "129161.652697299787032211349062",
+          "volume_usd": {
+            "h24": "537816.710262915"
+          },
+          "market_cap_usd": "1149187.49254777",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-10-20T03:03:29.000Z",
+            "migrated_destination_pool_address": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+        "type": "token",
+        "attributes": {
+          "address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+          "name": "Warren Currency",
+          "symbol": "Warren",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/eaulyvtuz6at9fxw16ivwqh5nihi",
+          "coingecko_coin_id": null,
+          "total_supply": "21000000000000.0",
+          "normalized_total_supply": "21000000.0",
+          "price_usd": "0.04874764923",
+          "fdv_usd": "1023700.6339074",
+          "total_reserve_in_usd": "80620.7345198201838629423267",
+          "volume_usd": {
+            "h24": "10660472.8035185"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-12-01T23:17:44.000Z",
+            "migrated_destination_pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+        "type": "token",
+        "attributes": {
+          "address": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+          "name": "STANK",
+          "symbol": "STANK",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180141/large/ro17tlfhm0e9vl3fx9ldy0mt41v3.?1793952869",
+          "coingecko_coin_id": "stank",
+          "total_supply": "999477720881140.0",
+          "normalized_total_supply": "999477720.88114",
+          "price_usd": "0.00139761487",
+          "fdv_usd": "1396884.92457457",
+          "total_reserve_in_usd": "56405.238289375439564910827572",
+          "volume_usd": {
+            "h24": "245280.345039242"
+          },
+          "market_cap_usd": "1396884.92457457",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-10-29T13:56:48.000Z",
+            "migrated_destination_pool_address": "6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+        "type": "token",
+        "attributes": {
+          "address": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+          "name": "embercurve",
+          "symbol": "EMBER",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102176976/large/giinqrdkzvkntah01nawlovbnkp3.?1789112047",
+          "coingecko_coin_id": "embercurve",
+          "total_supply": "965714426368048.0",
+          "normalized_total_supply": "965714426.368048",
+          "price_usd": "0.0009477006173",
+          "fdv_usd": "915208.15798311",
+          "total_reserve_in_usd": "163540.611603238517390063095785",
+          "volume_usd": {
+            "h24": "135825.882401707"
+          },
+          "market_cap_usd": "915473.326124449",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-09-09T22:25:01.000Z",
+            "migrated_destination_pool_address": "2y6PCqa4fEp3jLiFdan9jVMw7LSK8F3gwsTfy8p7traE"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_2y6PCqa4fEp3jLiFdan9jVMw7LSK8F3gwsTfy8p7traE",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+        "type": "token",
+        "attributes": {
+          "address": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+          "name": "AiDiglet",
+          "symbol": "DIGS",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180099/large/6m5ft4lyeyc57p0x3vhudxnjh5pu.?1793855409",
+          "coingecko_coin_id": "aidiglet",
+          "total_supply": "953333749666636.0",
+          "normalized_total_supply": "953333749.666636",
+          "price_usd": "0.0003502851681",
+          "fdv_usd": "333938.672725917",
+          "total_reserve_in_usd": "39629.35537626144385240855821",
+          "volume_usd": {
+            "h24": "542889.092668154"
+          },
+          "market_cap_usd": "333938.672725917",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-10-28T12:32:50.000Z",
+            "migrated_destination_pool_address": "3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+        "type": "token",
+        "attributes": {
+          "address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+          "name": "Fiona the Hippo",
+          "symbol": "FIONA",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180381/large/1sopyh9vztlbskjzbj7zl8gr35sw.?1795304487",
+          "coingecko_coin_id": "fiona-the-hippo",
+          "total_supply": "983983564943460.0",
+          "normalized_total_supply": "983983564.94346",
+          "price_usd": "0.0004322985847",
+          "fdv_usd": "425374.702452032",
+          "total_reserve_in_usd": "82136.409773792940857759136339",
+          "volume_usd": {
+            "h24": "356550.825431201"
+          },
+          "market_cap_usd": "425374.764819355",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-11-19T20:53:29.000Z",
+            "migrated_destination_pool_address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+        "type": "token",
+        "attributes": {
+          "address": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+          "name": "Jellykit",
+          "symbol": "Jellykit",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/rcohidbi6znzevm63v19sf6yqhhp",
+          "coingecko_coin_id": null,
+          "total_supply": "962545477141528.0",
+          "normalized_total_supply": "962545477.141528",
+          "price_usd": "0.0005259590524",
+          "fdv_usd": "506259.507003276",
+          "total_reserve_in_usd": "43714.0997074925940826959879563",
+          "volume_usd": {
+            "h24": "7463033.81617991"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-12-02T07:46:35.000Z",
+            "migrated_destination_pool_address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+        "type": "token",
+        "attributes": {
+          "address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+          "name": "Berkshire Hathaway xStock",
+          "symbol": "BRK.Bx",
+          "decimals": 8,
+          "image_url": "https://coin-images.coingecko.com/coins/images/55599/large/Ticker_BRK.B__Company_Name_berkshire-hathaway__size_200x200_2x.png?1746857982",
+          "coingecko_coin_id": "berkshire-hathaway-xstock",
+          "total_supply": "3223527231746.0",
+          "normalized_total_supply": "32235.27231746",
+          "price_usd": "575.4902991311",
+          "fdv_usd": "18551086.5085461",
+          "total_reserve_in_usd": "225009.1198453593017052442",
+          "volume_usd": {
+            "h24": "30481670.0427831"
+          },
+          "market_cap_usd": "2333119.72601868"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+        "type": "token",
+        "attributes": {
+          "address": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+          "name": "SIDOOR",
+          "symbol": "SIDOOR",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180401/large/ajc2xecavbvbyhbu3taw1xiqa87x.?1795440750",
+          "coingecko_coin_id": "sidoor",
+          "total_supply": "887763313329905.0",
+          "normalized_total_supply": "887763313.329905",
+          "price_usd": "0.000384114626",
+          "fdv_usd": "341002.873107344",
+          "total_reserve_in_usd": "32215.2160373037662936400621248",
+          "volume_usd": {
+            "h24": "167153.575805592"
+          },
+          "market_cap_usd": "341002.873107344",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-11-21T20:46:29.000Z",
+            "migrated_destination_pool_address": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+        "type": "token",
+        "attributes": {
+          "address": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+          "name": "Jimmy Rustles",
+          "symbol": "JIMMY",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180412/large/ivxggoguvrnxuj1wnbtft1xw6u4g.?1795532164",
+          "coingecko_coin_id": "jimmy-rustles",
+          "total_supply": "933784059018479.0",
+          "normalized_total_supply": "933784059.018479",
+          "price_usd": "0.0002220177118",
+          "fdv_usd": "207316.600079142",
+          "total_reserve_in_usd": "33347.9505589252090307930238778",
+          "volume_usd": {
+            "h24": "289584.750013062"
+          },
+          "market_cap_usd": "207316.60017652",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-11-23T21:11:11.000Z",
+            "migrated_destination_pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+        "type": "token",
+        "attributes": {
+          "address": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+          "name": "PumpChan",
+          "symbol": "PUMPCHAN",
+          "decimals": 6,
+          "image_url": "https://coin-images.coingecko.com/coins/images/102180463/large/cgpgdu48gvw5h9qsqvyvrw4ut0vs.?1795768569",
+          "coingecko_coin_id": null,
+          "total_supply": "989808640250314.0",
+          "normalized_total_supply": "989808640.250314",
+          "price_usd": "0.0002455701613",
+          "fdv_usd": "243067.467451456",
+          "total_reserve_in_usd": "20007.176653433142733558910738",
+          "volume_usd": {
+            "h24": "536932.499729843"
+          },
+          "market_cap_usd": "243067.467451456",
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-11-26T01:31:10.000Z",
+            "migrated_destination_pool_address": "DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_DDcyemq9bkyqtC93djkwaH6VaMKCjVsoCUVGV29q7teB",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
+        "type": "token",
+        "attributes": {
+          "address": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
+          "name": "I Shoe Speed",
+          "symbol": "ishoespeed",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/scqpvstiipvog4a4dsfimpdd1jn6",
+          "coingecko_coin_id": null,
+          "total_supply": "967116702840501.0",
+          "normalized_total_supply": "967116702.840501",
+          "price_usd": "0.0001170948652",
+          "fdv_usd": "113244.399957808",
+          "total_reserve_in_usd": "13311.726154954556186028561892",
+          "volume_usd": {
+            "h24": "1226562.76283571"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": 100,
+            "completed": true,
+            "completed_at": "2026-12-02T16:46:53.000Z",
+            "migrated_destination_pool_address": "FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa"
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_FaPTECtYz7dGtmi9dxTUW1nNKfXmwJBiW93pzUGgDnUa",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "solana_HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+        "type": "token",
+        "attributes": {
+          "address": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+          "name": "BuffettCoin",
+          "symbol": "BUFFETT",
+          "decimals": 6,
+          "image_url": "https://assets.geckoterminal.com/4gryylj0omydaqnkov32g12o4nob",
+          "coingecko_coin_id": null,
+          "total_supply": "995429894949251.0",
+          "normalized_total_supply": "995429894.949251",
+          "price_usd": "0.0001052840762",
+          "fdv_usd": "104802.916898629",
+          "total_reserve_in_usd": "16532.14370629451473117083294",
+          "volume_usd": {
+            "h24": "2443174.16019927"
+          },
+          "market_cap_usd": null,
+          "launchpad_details": {
+            "graduation_percentage": null,
+            "completed": false,
+            "completed_at": null,
+            "migrated_destination_pool_address": null
+          }
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "solana_8FZVQu5jYrabYWYmuJWfUuAb97SftdjMyxMWxAndZdeZ",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
