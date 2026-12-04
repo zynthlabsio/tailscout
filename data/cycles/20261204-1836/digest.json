@@ -1,0 +1,454 @@
+{
+  "product": "TailScout",
+  "version": 1,
+  "cycleId": "20261204-1836",
+  "scannedAt": "2026-12-04T18:37:21.256Z",
+  "candidateCount": 56,
+  "ranked": [
+    {
+      "rank": 1,
+      "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+      "symbol": "QTC",
+      "score": 89.6,
+      "riskFlags": 0
+    },
+    {
+      "rank": 2,
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": "SPCX",
+      "score": 89.1,
+      "riskFlags": 0
+    },
+    {
+      "rank": 3,
+      "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "symbol": "ACT",
+      "score": 86.9,
+      "riskFlags": 0
+    },
+    {
+      "rank": 4,
+      "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "symbol": "CARDS",
+      "score": 86,
+      "riskFlags": 0
+    },
+    {
+      "rank": 5,
+      "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "symbol": "ANSEM",
+      "score": 85.8,
+      "riskFlags": 0
+    },
+    {
+      "rank": 6,
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "symbol": "TRUMP",
+      "score": 85.5,
+      "riskFlags": 0
+    },
+    {
+      "rank": 7,
+      "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+      "symbol": "VINE",
+      "score": 85.5,
+      "riskFlags": 0
+    },
+    {
+      "rank": 8,
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "score": 84.8,
+      "riskFlags": 0
+    },
+    {
+      "rank": 9,
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "score": 84,
+      "riskFlags": 0
+    },
+    {
+      "rank": 10,
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "score": 82.9,
+      "riskFlags": 0
+    },
+    {
+      "rank": 11,
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "symbol": "CATE",
+      "score": 82.3,
+      "riskFlags": 0
+    },
+    {
+      "rank": 12,
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "score": 82.3,
+      "riskFlags": 0
+    },
+    {
+      "rank": 13,
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "symbol": "SI",
+      "score": 80.7,
+      "riskFlags": 0
+    },
+    {
+      "rank": 14,
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "symbol": "mihao",
+      "score": 79.5,
+      "riskFlags": 0
+    },
+    {
+      "rank": 15,
+      "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "symbol": "FIONA",
+      "score": 78.6,
+      "riskFlags": 0
+    },
+    {
+      "rank": 16,
+      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "symbol": "JOB",
+      "score": 77.6,
+      "riskFlags": 0
+    },
+    {
+      "rank": 17,
+      "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+      "symbol": "QI",
+      "score": 75.6,
+      "riskFlags": 0
+    },
+    {
+      "rank": 18,
+      "mint": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+      "symbol": "STANK",
+      "score": 74.9,
+      "riskFlags": 0
+    },
+    {
+      "rank": 19,
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "symbol": "TROLL",
+      "score": 74.6,
+      "riskFlags": 0
+    },
+    {
+      "rank": 20,
+      "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+      "symbol": "FLOAT",
+      "score": 74.6,
+      "riskFlags": 0
+    },
+    {
+      "rank": 21,
+      "mint": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+      "symbol": "BB84",
+      "score": 73.4,
+      "riskFlags": 0
+    },
+    {
+      "rank": 22,
+      "mint": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
+      "symbol": "NIO",
+      "score": 72,
+      "riskFlags": 0
+    },
+    {
+      "rank": 23,
+      "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "symbol": "Warren",
+      "score": 71.8,
+      "riskFlags": 0
+    },
+    {
+      "rank": 24,
+      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+      "symbol": "Pois",
+      "score": 68.3,
+      "riskFlags": 0
+    },
+    {
+      "rank": 25,
+      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "symbol": "Jesus",
+      "score": 67.6,
+      "riskFlags": 1
+    },
+    {
+      "rank": 26,
+      "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+      "symbol": "STRK",
+      "score": 67.1,
+      "riskFlags": 0
+    },
+    {
+      "rank": 27,
+      "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "symbol": "PQC",
+      "score": 66.7,
+      "riskFlags": 1
+    },
+    {
+      "rank": 28,
+      "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+      "symbol": "OPCAT",
+      "score": 62.3,
+      "riskFlags": 1
+    },
+    {
+      "rank": 29,
+      "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "symbol": "Jellykit",
+      "score": 61.2,
+      "riskFlags": 0
+    },
+    {
+      "rank": 30,
+      "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+      "symbol": "QEPE",
+      "score": 58.6,
+      "riskFlags": 1
+    },
+    {
+      "rank": 31,
+      "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
+      "symbol": "GROKAMI",
+      "score": 56.9,
+      "riskFlags": 0
+    },
+    {
+      "rank": 32,
+      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "symbol": "QI",
+      "score": 56.6,
+      "riskFlags": 1
+    },
+    {
+      "rank": 33,
+      "mint": "FHtqz7Djr9cedN6syyU5SgXoNMizT5rCjCA9Lh2Xpump",
+      "symbol": "juhn",
+      "score": 52.5,
+      "riskFlags": 2
+    },
+    {
+      "rank": 34,
+      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "symbol": "SQI",
+      "score": 52.1,
+      "riskFlags": 1
+    },
+    {
+      "rank": 35,
+      "mint": "5xCPe8V4fvqAyevRyva7AvMPwhJ3YQn9vscGXroRutQ2",
+      "symbol": "Falcon",
+      "score": 50.6,
+      "riskFlags": 1
+    },
+    {
+      "rank": 36,
+      "mint": "FT7wJDH92J3mtwHmpX3RViUDRKdKvLAcmVXCz9Uupump",
+      "symbol": "SUZY",
+      "score": 48.1,
+      "riskFlags": 1
+    },
+    {
+      "rank": 37,
+      "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+      "symbol": "Jordglob",
+      "score": 47.9,
+      "riskFlags": 1
+    },
+    {
+      "rank": 38,
+      "mint": "C5j9h9TgUuJA9sHcjvXDpWyNBDQTCx8SXRhemMZpump",
+      "symbol": "QI",
+      "score": 46.3,
+      "riskFlags": 2
+    },
+    {
+      "rank": 39,
+      "mint": "7nCtzSCs9KXqHL3vTerijydxiXLYCpKn3osfzbMLpump",
+      "symbol": "Percy",
+      "score": 44.5,
+      "riskFlags": 3
+    },
+    {
+      "rank": 40,
+      "mint": "7YavB62WwtHyAra7i7amPkW3Cykq9f6oBmW3QZhHko2T",
+      "symbol": "ACR",
+      "score": 43.7,
+      "riskFlags": 1
+    },
+    {
+      "rank": 41,
+      "mint": "AYHNfSRpGTYgDrLVXadseR6PbFUjeS9xPLFujzeSibuR",
+      "symbol": "OPSEC",
+      "score": 39.7,
+      "riskFlags": 2
+    },
+    {
+      "rank": 42,
+      "mint": "BPQ1x6nNzCvFNycqzHKq84RvuEHSNY3aVRnR3DPXpump",
+      "symbol": "BREAKING",
+      "score": 35.3,
+      "riskFlags": 3
+    },
+    {
+      "rank": 43,
+      "mint": "GyLuCXcH18a2D44cfXZs1GUghxxbktLUnEzXTFdRpump",
+      "symbol": "HILLHOUSE",
+      "score": 34.9,
+      "riskFlags": 1
+    },
+    {
+      "rank": 44,
+      "mint": "AN7phmGddVj89FgXPH7PcKZXdJ9oRP5CBtheXxWGpump",
+      "symbol": "BREAKING",
+      "score": 33.1,
+      "riskFlags": 3
+    },
+    {
+      "rank": 45,
+      "mint": "FQZWQun9yamXh8sXSdLMcfvnrsPJ7HAvBsUYiX7ypump",
+      "symbol": "HANUTAH",
+      "score": 32,
+      "riskFlags": 3
+    },
+    {
+      "rank": 46,
+      "mint": "76SeaqQqjiw9NcVzimQjZybfGvzivHLasDgD9BRjpump",
+      "symbol": "SFGANG",
+      "score": 31.8,
+      "riskFlags": 3
+    },
+    {
+      "rank": 47,
+      "mint": "7P16vY83vHBWaBR53v6v6S9Lgmt7DhJ9A51VVMy9pump",
+      "symbol": "SOOTS",
+      "score": 30.5,
+      "riskFlags": 3
+    },
+    {
+      "rank": 48,
+      "mint": "H12NUHBSi91KcdcWTR1QC4RbzniSuxQTm7R8Q8iTpump",
+      "symbol": "Jenson 6",
+      "score": 27.9,
+      "riskFlags": 3
+    },
+    {
+      "rank": 49,
+      "mint": "GzhcG5RTF7wCp86VD5zMzpjRhCMjNAFJwEZiFm8qpump",
+      "symbol": "LaMisery",
+      "score": 25.4,
+      "riskFlags": 4
+    },
+    {
+      "rank": 50,
+      "mint": "7ywhYhVpAKvnKnp9XVfiM4nG6YcawBQKiaiMkydbpump",
+      "symbol": "MGOAT",
+      "score": 21.9,
+      "riskFlags": 4
+    },
+    {
+      "rank": 51,
+      "mint": "4ScG9BrcmSzW3QhJBFUGntFzT3ydkkV5uPttihkApump",
+      "symbol": "Roy",
+      "score": 21.3,
+      "riskFlags": 3
+    },
+    {
+      "rank": 52,
+      "mint": "3nif66zGAG3e1e9NcSw9axrbm9hEGDoCjkSAfgNopump",
+      "symbol": "song",
+      "score": 20.3,
+      "riskFlags": 4
+    },
+    {
+      "rank": 53,
+      "mint": "8QFDFE9KSuWgAQLj7LpxvjYJqLWGCWnfRSoYgQUGpump",
+      "symbol": "GrenCAT",
+      "score": 20.3,
+      "riskFlags": 3
+    },
+    {
+      "rank": 54,
+      "mint": "J9VtxgqtoE7UaLhFmgpqJcZqvet6AZefyf7erDWTpump",
+      "symbol": "stoploss",
+      "score": 19.9,
+      "riskFlags": 4
+    },
+    {
+      "rank": 55,
+      "mint": "GRPobWhWnPHtJq2KBmKjq3ikLiVY5hUuF7RiqNtvpump",
+      "symbol": "song",
+      "score": 12.4,
+      "riskFlags": 4
+    },
+    {
+      "rank": 56,
+      "mint": "GPcoTYhud79mFXUeXbATZfMwZPkJZYrPhuZF6iQNpump",
+      "symbol": "GrenCAT",
+      "score": 12.4,
+      "riskFlags": 4
+    }
+  ],
+  "briefs": [
+    {
+      "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+      "symbol": "QTC",
+      "headline": "QTC — TailScout score 89.6/100 (rank #1)"
+    },
+    {
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "symbol": "SPCX",
+      "headline": "SPCX — TailScout score 89.1/100 (rank #2)"
+    },
+    {
+      "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "symbol": "ACT",
+      "headline": "ACT — TailScout score 86.9/100 (rank #3)"
+    },
+    {
+      "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "symbol": "CARDS",
+      "headline": "CARDS — TailScout score 86.0/100 (rank #4)"
+    },
+    {
+      "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "symbol": "ANSEM",
+      "headline": "ANSEM — TailScout score 85.8/100 (rank #5)"
+    }
+  ],
+  "trendingContext": [
+    "BTC",
+    "ZEC",
+    "SOL",
+    "STRK",
+    "QTC",
+    "XRP",
+    "NEAR",
+    "PENGU",
+    "QRL",
+    "WLFI",
+    "HYPE",
+    "ETH",
+    "ALGO",
+    "PEARL",
+    "TAO"
+  ],
+  "dataSource": "CoinGecko API (onchain Solana pools + token markets)",
+  "sha256": "5d90b8c55411f0e057aa25751312a8cd2785681726cdc086821dfa436bfbef3d",
+  "anchor": {
+    "signature": "4XHjoVGARGmcgEWwA2H6wwNEs4kKMtoEJKHmaYg9ene5vsaXmFJEbD9DGeg4L6SLTfET2da7USrBzGZqrDC5k2CL",
+    "memo": "tailscout:20261204-1836:5d90b8c55411f0e057aa25751312a8cd2785681726cdc086821dfa436bfbef3d",
+    "wallet": "5WV7yyG8WM3vKshksXGZDkvPncDQSqWFnToKM1zcQKAA",
+    "cluster": "devnet",
+    "explorerUrl": "https://explorer.solana.com/tx/4XHjoVGARGmcgEWwA2H6wwNEs4kKMtoEJKHmaYg9ene5vsaXmFJEbD9DGeg4L6SLTfET2da7USrBzGZqrDC5k2CL?cluster=devnet"
+  }
+}
