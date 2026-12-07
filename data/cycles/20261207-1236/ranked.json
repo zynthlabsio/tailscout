@@ -1,0 +1,8226 @@
+[
+  {
+    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+    "symbol": "CLAUDIA",
+    "name": "Claudia",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
+    "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+    "poolName": "CLAUDIA / SOL",
+    "source": "trending",
+    "priceUsd": 0.011241142153228917,
+    "fdvUsd": 10636497.3650025,
+    "marketCapUsd": 10636498.0073268,
+    "reserveUsd": 494784.7142,
+    "volumeUsd": {
+      "m5": 35.6770763438,
+      "m15": 365.931066884,
+      "m30": 1671.3039088521,
+      "h1": 11869.131473381,
+      "h6": 189926.135322967,
+      "h24": 717542.006451891
+    },
+    "priceChangePct": {
+      "m5": 0.449,
+      "m15": 0.029,
+      "m30": -0.533,
+      "h1": -3.759,
+      "h6": 2.045,
+      "h24": -1.209
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "uniqueTraders": 2
+      },
+      "m15": {
+        "buys": 6,
+        "sells": 8,
+        "buyers": 6,
+        "sellers": 8,
+        "uniqueTraders": 13
+      },
+      "m30": {
+        "buys": 18,
+        "sells": 20,
+        "buyers": 17,
+        "sellers": 14,
+        "uniqueTraders": 28
+      },
+      "h1": {
+        "buys": 89,
+        "sells": 68,
+        "buyers": 63,
+        "sellers": 47,
+        "uniqueTraders": 92
+      },
+      "h6": {
+        "buys": 797,
+        "sells": 921,
+        "buyers": 360,
+        "sellers": 419,
+        "uniqueTraders": 601
+      },
+      "h24": {
+        "buys": 3731,
+        "sells": 3630,
+        "buyers": 1314,
+        "sellers": 1364,
+        "uniqueTraders": 2036
+      }
+    },
+    "poolCreatedAt": 1791337470000,
+    "ageHours": 1474.8789125,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.01123789174,
+    "tokenFdvUsd": 10633421.7915256,
+    "tokenMarketCapUsd": 10633422.4336642,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 973753.294593903
+    },
+    "totalSupply": 946211445693929,
+    "holders": null,
+    "score": 86,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 89.8,
+        "inputs": {
+          "reserveUsd": 494784.7142
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 100,
+        "inputs": {
+          "volLiqRatio": 1.4502105377528882
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 49.6,
+        "inputs": {
+          "changeH1": -3.759,
+          "changeH6": 2.045,
+          "changeH24": -1.209,
+          "blended": -0.7076000000000001
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 98,
+        "inputs": {
+          "avgShortMovePct": 0.337
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 1474.8789125
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 89.6,
+        "inputs": {
+          "uniqueTraders24h": 2036,
+          "buyRatio24h": 0.5068604809129195
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 1
+  },
+  {
+    "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+    "symbol": "WETH",
+    "name": "Wrapped Ether (Wormhole)",
+    "decimals": 8,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286",
+    "poolAddress": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+    "poolName": "WETH / SOL",
+    "source": "trending",
+    "priceUsd": 1469.6536942837058,
+    "fdvUsd": 72064160.6291835,
+    "marketCapUsd": 0,
+    "reserveUsd": 3467640.3077,
+    "volumeUsd": {
+      "m5": 11954.3388027628,
+      "m15": 269163.089367073,
+      "m30": 412027.066182026,
+      "h1": 861272.711416604,
+      "h6": 3998807.86759899,
+      "h24": 19021559.6779738
+    },
+    "priceChangePct": {
+      "m5": 0.163,
+      "m15": -0.148,
+      "m30": -0.281,
+      "h1": -0.789,
+      "h6": -1.513,
+      "h24": 2.215
+    },
+    "transactions": {
+      "m5": {
+        "buys": 16,
+        "sells": 2,
+        "buyers": 6,
+        "sellers": 2,
+        "uniqueTraders": 8
+      },
+      "m15": {
+        "buys": 86,
+        "sells": 235,
+        "buyers": 14,
+        "sellers": 50,
+        "uniqueTraders": 56
+      },
+      "m30": {
+        "buys": 186,
+        "sells": 430,
+        "buyers": 31,
+        "sellers": 70,
+        "uniqueTraders": 83
+      },
+      "h1": {
+        "buys": 522,
+        "sells": 778,
+        "buyers": 60,
+        "sellers": 112,
+        "uniqueTraders": 138
+      },
+      "h6": {
+        "buys": 3036,
+        "sells": 3603,
+        "buyers": 222,
+        "sellers": 315,
+        "uniqueTraders": 441
+      },
+      "h24": {
+        "buys": 16679,
+        "sells": 16173,
+        "buyers": 1513,
+        "sellers": 1782,
+        "uniqueTraders": 2437
+      }
+    },
+    "poolCreatedAt": 1777593604000,
+    "ageHours": 5292.619468333333,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 1469.6536942837,
+    "tokenFdvUsd": 72064160.6291838,
+    "tokenMarketCapUsd": 0,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 23822192.6831451
+    },
+    "totalSupply": 4903479024309,
+    "holders": null,
+    "score": 85.1,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 3467640.3077
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 80.3,
+        "inputs": {
+          "volLiqRatio": 5.485447736818566
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 50.1,
+        "inputs": {
+          "changeH1": -0.789,
+          "changeH6": -1.513,
+          "changeH24": 2.215,
+          "blended": 0.1592
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 98.8,
+        "inputs": {
+          "avgShortMovePct": 0.19733333333333336
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 5292.619468333333
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 91.6,
+        "inputs": {
+          "uniqueTraders24h": 2437,
+          "buyRatio24h": 0.5077012054060636
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 2
+  },
+  {
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "symbol": "STONK",
+    "name": "STONK",
+    "decimals": 9,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+    "poolAddress": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+    "poolName": "STONK / SOL",
+    "source": "trending",
+    "priceUsd": 0.04698455094652842,
+    "fdvUsd": 35694530.5514866,
+    "marketCapUsd": 35695219.7020364,
+    "reserveUsd": 781147.7329,
+    "volumeUsd": {
+      "m5": 3593.8483019,
+      "m15": 8779.3344916367,
+      "m30": 12296.3912205246,
+      "h1": 19422.9666010902,
+      "h6": 121972.495008009,
+      "h24": 675555.613688038
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": -0.417,
+      "m30": -0.188,
+      "h1": -1.824,
+      "h6": -2.741,
+      "h24": -11.306
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 0,
+        "sells": 4,
+        "buyers": 0,
+        "sellers": 3,
+        "uniqueTraders": 3
+      },
+      "m30": {
+        "buys": 27,
+        "sells": 6,
+        "buyers": 10,
+        "sellers": 5,
+        "uniqueTraders": 14
+      },
+      "h1": {
+        "buys": 35,
+        "sells": 7,
+        "buyers": 15,
+        "sellers": 6,
+        "uniqueTraders": 20
+      },
+      "h6": {
+        "buys": 92,
+        "sells": 73,
+        "buyers": 48,
+        "sellers": 37,
+        "uniqueTraders": 78
+      },
+      "h24": {
+        "buys": 837,
+        "sells": 895,
+        "buyers": 308,
+        "sellers": 329,
+        "uniqueTraders": 501
+      }
+    },
+    "poolCreatedAt": 1785902293000,
+    "ageHours": 2984.6503013888887,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.04698455095,
+    "tokenFdvUsd": 35694530.5488492,
+    "tokenMarketCapUsd": 35695219.699399,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 3019398.3278908
+    },
+    "totalSupply": 759707815223603600,
+    "holders": null,
+    "score": 84.9,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 96.4,
+        "inputs": {
+          "reserveUsd": 781147.7329
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 96.1,
+        "inputs": {
+          "volLiqRatio": 0.8648243926664771
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 47,
+        "inputs": {
+          "changeH1": -1.824,
+          "changeH6": -2.741,
+          "changeH24": -11.306,
+          "blended": -5.93775
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 98.8,
+        "inputs": {
+          "avgShortMovePct": 0.20166666666666666
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 2984.6503013888887
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 73.5,
+        "inputs": {
+          "uniqueTraders24h": 501,
+          "buyRatio24h": 0.48325635103926096
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 3
+  },
+  {
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "symbol": "TRUMP",
+    "name": "OFFICIAL TRUMP",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+    "poolAddress": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+    "poolName": "TRUMP / USDC",
+    "source": "trending",
+    "priceUsd": 0.7451833826195726,
+    "fdvUsd": 744560367.221723,
+    "marketCapUsd": 226248393.311695,
+    "reserveUsd": 3116327.5107,
+    "volumeUsd": {
+      "m5": 1049.3362334759,
+      "m15": 14985.1850601016,
+      "m30": 25154.0430000716,
+      "h1": 69957.5433255802,
+      "h6": 387176.049398054,
+      "h24": 1874834.68246642
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 0.243,
+      "m30": 0.319,
+      "h1": 0.105,
+      "h6": -0.983,
+      "h24": -0.897
+    },
+    "transactions": {
+      "m5": {
+        "buys": 3,
+        "sells": 0,
+        "buyers": 3,
+        "sellers": 0,
+        "uniqueTraders": 3
+      },
+      "m15": {
+        "buys": 24,
+        "sells": 21,
+        "buyers": 7,
+        "sellers": 10,
+        "uniqueTraders": 15
+      },
+      "m30": {
+        "buys": 48,
+        "sells": 33,
+        "buyers": 16,
+        "sellers": 12,
+        "uniqueTraders": 25
+      },
+      "h1": {
+        "buys": 124,
+        "sells": 106,
+        "buyers": 31,
+        "sellers": 32,
+        "uniqueTraders": 54
+      },
+      "h6": {
+        "buys": 531,
+        "sells": 734,
+        "buyers": 81,
+        "sellers": 110,
+        "uniqueTraders": 158
+      },
+      "h24": {
+        "buys": 2861,
+        "sells": 3113,
+        "buyers": 226,
+        "sellers": 268,
+        "uniqueTraders": 415
+      }
+    },
+    "poolCreatedAt": 1737183238000,
+    "ageHours": 16517.721134722222,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.7451286558,
+    "tokenFdvUsd": 745127677.368208,
+    "tokenMarketCapUsd": 226420780.957885,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 2649804.30023974
+    },
+    "totalSupply": 999998686907017,
+    "holders": null,
+    "score": 84.8,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 3116327.5107
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 89.7,
+        "inputs": {
+          "volLiqRatio": 0.6016167030034941
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 49.7,
+        "inputs": {
+          "changeH1": 0.105,
+          "changeH6": -0.983,
+          "changeH24": -0.897,
+          "blended": -0.6766
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 98.9,
+        "inputs": {
+          "avgShortMovePct": 0.18733333333333335
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 16517.721134722222
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 71.2,
+        "inputs": {
+          "uniqueTraders24h": 415,
+          "buyRatio24h": 0.478908603950452
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 4
+  },
+  {
+    "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+    "symbol": "jellyjelly",
+    "name": "jelly-my-jelly",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/54087/large/jellyjelly-logo.webp?1738218050",
+    "poolAddress": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
+    "poolName": "jellyjelly / SOL",
+    "source": "trending",
+    "priceUsd": 0.03926469526668528,
+    "fdvUsd": 39263359.4052231,
+    "marketCapUsd": 39264659.9058596,
+    "reserveUsd": 3268390.9262,
+    "volumeUsd": {
+      "m5": 53.1436961014,
+      "m15": 8904.6063215535,
+      "m30": 32786.879359415,
+      "h1": 47928.702826539,
+      "h6": 231734.934138004,
+      "h24": 2163084.04196807
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 0.101,
+      "m30": -2.191,
+      "h1": -2.985,
+      "h6": -0.995,
+      "h24": -5.396
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 37,
+        "sells": 7,
+        "buyers": 4,
+        "sellers": 4,
+        "uniqueTraders": 6
+      },
+      "m30": {
+        "buys": 82,
+        "sells": 82,
+        "buyers": 22,
+        "sellers": 10,
+        "uniqueTraders": 30
+      },
+      "h1": {
+        "buys": 186,
+        "sells": 172,
+        "buyers": 31,
+        "sellers": 12,
+        "uniqueTraders": 37
+      },
+      "h6": {
+        "buys": 1075,
+        "sells": 1035,
+        "buyers": 70,
+        "sellers": 74,
+        "uniqueTraders": 106
+      },
+      "h24": {
+        "buys": 8088,
+        "sells": 7467,
+        "buyers": 277,
+        "sellers": 256,
+        "uniqueTraders": 371
+      }
+    },
+    "poolCreatedAt": 1777593710000,
+    "ageHours": 5292.590023888889,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.03926469527,
+    "tokenFdvUsd": 39263359.4019085,
+    "tokenMarketCapUsd": 39264659.9025448,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 2212896.97984653
+    },
+    "totalSupply": 999965977966524,
+    "holders": null,
+    "score": 84.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 3268390.9262
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 91.6,
+        "inputs": {
+          "volLiqRatio": 0.6618192532075663
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 48.4,
+        "inputs": {
+          "changeH1": -2.985,
+          "changeH6": -0.995,
+          "changeH24": -5.396,
+          "blended": -3.2529
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 95.4,
+        "inputs": {
+          "avgShortMovePct": 0.7639999999999999
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 5292.590023888889
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 70,
+        "inputs": {
+          "uniqueTraders24h": 371,
+          "buyRatio24h": 0.5199614271938283
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 5
+  },
+  {
+    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "symbol": "ZEC",
+    "name": "Zcash",
+    "decimals": 8,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
+    "poolAddress": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+    "poolName": "ZEC / SOL",
+    "source": "trending",
+    "priceUsd": 812.2225665604117,
+    "fdvUsd": 84651948.2002755,
+    "marketCapUsd": 84538966.698863,
+    "reserveUsd": 2726515.3897,
+    "volumeUsd": {
+      "m5": 25618.8876762474,
+      "m15": 112153.019463583,
+      "m30": 216460.682766327,
+      "h1": 371403.845921715,
+      "h6": 3241495.14716166,
+      "h24": 14318616.5857742
+    },
+    "priceChangePct": {
+      "m5": 0.748,
+      "m15": 1.114,
+      "m30": 2.222,
+      "h1": 0.885,
+      "h6": 3.428,
+      "h24": -3.861
+    },
+    "transactions": {
+      "m5": {
+        "buys": 27,
+        "sells": 0,
+        "buyers": 11,
+        "sellers": 0,
+        "uniqueTraders": 11
+      },
+      "m15": {
+        "buys": 190,
+        "sells": 23,
+        "buyers": 31,
+        "sellers": 7,
+        "uniqueTraders": 36
+      },
+      "m30": {
+        "buys": 515,
+        "sells": 33,
+        "buyers": 65,
+        "sellers": 15,
+        "uniqueTraders": 77
+      },
+      "h1": {
+        "buys": 602,
+        "sells": 283,
+        "buyers": 79,
+        "sellers": 85,
+        "uniqueTraders": 137
+      },
+      "h6": {
+        "buys": 4373,
+        "sells": 3757,
+        "buyers": 547,
+        "sellers": 584,
+        "uniqueTraders": 850
+      },
+      "h24": {
+        "buys": 14366,
+        "sells": 14901,
+        "buyers": 1044,
+        "sellers": 1263,
+        "uniqueTraders": 1837
+      }
+    },
+    "poolCreatedAt": 1778294131000,
+    "ageHours": 5098.028634722222,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 815.0928003735,
+    "tokenFdvUsd": 84859759.7589411,
+    "tokenMarketCapUsd": 84746500.8999201,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 38456872.4774873
+    },
+    "totalSupply": 10411055001352,
+    "holders": null,
+    "score": 83.9,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 2726515.3897
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 81.5,
+        "inputs": {
+          "volLiqRatio": 5.251617738841989
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 49.9,
+        "inputs": {
+          "changeH1": 0.885,
+          "changeH6": 3.428,
+          "changeH24": -3.861,
+          "blended": -0.12335000000000029
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 91.8,
+        "inputs": {
+          "avgShortMovePct": 1.3613333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 5098.028634722222
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 88.4,
+        "inputs": {
+          "uniqueTraders24h": 1837,
+          "buyRatio24h": 0.4908600129839068
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 6
+  },
+  {
+    "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+    "symbol": "ACT",
+    "name": "Act I : The AI Prophecy",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/50984/large/ai_prophecy.jpg?1729653897",
+    "poolAddress": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+    "poolName": "ACT / SOL",
+    "source": "trending",
+    "priceUsd": 0.009790682449847132,
+    "fdvUsd": 9308161.99912429,
+    "marketCapUsd": 9308161.9997029,
+    "reserveUsd": 1124797.8367,
+    "volumeUsd": {
+      "m5": 341.7386846971,
+      "m15": 1755.7440811342,
+      "m30": 2491.5463345083,
+      "h1": 8639.0601435311,
+      "h6": 130760.518769567,
+      "h24": 559821.814535836
+    },
+    "priceChangePct": {
+      "m5": -0.104,
+      "m15": -0.389,
+      "m30": -0.073,
+      "h1": -0.608,
+      "h6": 0.176,
+      "h24": -3.714
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 31,
+        "buyers": 0,
+        "sellers": 2,
+        "uniqueTraders": 2
+      },
+      "m15": {
+        "buys": 14,
+        "sells": 33,
+        "buyers": 3,
+        "sellers": 3,
+        "uniqueTraders": 4
+      },
+      "m30": {
+        "buys": 15,
+        "sells": 71,
+        "buyers": 4,
+        "sellers": 6,
+        "uniqueTraders": 7
+      },
+      "h1": {
+        "buys": 73,
+        "sells": 122,
+        "buyers": 11,
+        "sellers": 13,
+        "uniqueTraders": 17
+      },
+      "h6": {
+        "buys": 1153,
+        "sells": 1302,
+        "buyers": 54,
+        "sellers": 67,
+        "uniqueTraders": 84
+      },
+      "h24": {
+        "buys": 4475,
+        "sells": 4816,
+        "buyers": 144,
+        "sellers": 203,
+        "uniqueTraders": 252
+      }
+    },
+    "poolCreatedAt": 1729337799000,
+    "ageHours": 18697.00974611111,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.00979068245,
+    "tokenFdvUsd": 9283749.9276663,
+    "tokenMarketCapUsd": 9283749.92824339,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 570694.837412899
+    },
+    "totalSupply": 948222963539304,
+    "holders": null,
+    "score": 83.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 1124797.8367
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 85.3,
+        "inputs": {
+          "volLiqRatio": 0.49770882932907756
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 49.2,
+        "inputs": {
+          "changeH1": -0.608,
+          "changeH6": 0.176,
+          "changeH24": -3.714,
+          "blended": -1.576
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 98.9,
+        "inputs": {
+          "avgShortMovePct": 0.18866666666666665
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 18697.00974611111
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 65.7,
+        "inputs": {
+          "uniqueTraders24h": 252,
+          "buyRatio24h": 0.48164890754493594
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 7
+  },
+  {
+    "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+    "symbol": "CATE",
+    "name": "Catecoin",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/a0g5k3pvfiamtkx7olvnchrdsa4e",
+    "poolAddress": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+    "poolName": "CATE / SOL",
+    "source": "trending",
+    "priceUsd": 0.018046032412895107,
+    "fdvUsd": 17398881.8467194,
+    "marketCapUsd": 17403169.1161615,
+    "reserveUsd": 1238785.4007,
+    "volumeUsd": {
+      "m5": 7.1189965786,
+      "m15": 1548.3166913321,
+      "m30": 2756.0275434018,
+      "h1": 10539.5217426745,
+      "h6": 61055.7428046346,
+      "h24": 394638.556435804
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": -0.284,
+      "m30": -0.239,
+      "h1": -0.658,
+      "h6": -2.167,
+      "h24": -1.728
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 11,
+        "sells": 10,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 11
+      },
+      "m30": {
+        "buys": 25,
+        "sells": 18,
+        "buyers": 18,
+        "sellers": 14,
+        "uniqueTraders": 27
+      },
+      "h1": {
+        "buys": 66,
+        "sells": 46,
+        "buyers": 40,
+        "sellers": 28,
+        "uniqueTraders": 57
+      },
+      "h6": {
+        "buys": 329,
+        "sells": 292,
+        "buyers": 187,
+        "sellers": 168,
+        "uniqueTraders": 278
+      },
+      "h24": {
+        "buys": 1899,
+        "sells": 1565,
+        "buyers": 730,
+        "sellers": 741,
+        "uniqueTraders": 1134
+      }
+    },
+    "poolCreatedAt": 1785083563000,
+    "ageHours": 3212.0753016666667,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.01804603241,
+    "tokenFdvUsd": 17398881.8495106,
+    "tokenMarketCapUsd": 17403169.1189535,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 549072.458671072
+    },
+    "totalSupply": 964138900530732,
+    "holders": null,
+    "score": 82.5,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 1238785.4007
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 73.1,
+        "inputs": {
+          "volLiqRatio": 0.31856894359007276
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 49.2,
+        "inputs": {
+          "changeH1": -0.658,
+          "changeH6": -2.167,
+          "changeH24": -1.728,
+          "blended": -1.61415
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 99,
+        "inputs": {
+          "avgShortMovePct": 0.1743333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 3212.0753016666667
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 81.6,
+        "inputs": {
+          "uniqueTraders24h": 1134,
+          "buyRatio24h": 0.5482101616628176
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 8
+  },
+  {
+    "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+    "symbol": "TripleT",
+    "name": "Tung Tung Tung Sahur",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102172342/large/TripleT.png?1772991763",
+    "poolAddress": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+    "poolName": "TripleT / SOL",
+    "source": "trending",
+    "priceUsd": 0.0016195878069615874,
+    "fdvUsd": 1635797.96716583,
+    "marketCapUsd": 1635797.96932307,
+    "reserveUsd": 231793.1865,
+    "volumeUsd": {
+      "m5": 57.4864119395,
+      "m15": 135.3396322207,
+      "m30": 309.3109033591,
+      "h1": 880.7432284073,
+      "h6": 11556.7008938238,
+      "h24": 252535.537046641
+    },
+    "priceChangePct": {
+      "m5": 0.297,
+      "m15": 1.346,
+      "m30": 0.281,
+      "h1": -0.37,
+      "h6": -0.234,
+      "h24": 0.586
+    },
+    "transactions": {
+      "m5": {
+        "buys": 3,
+        "sells": 3,
+        "buyers": 3,
+        "sellers": 2,
+        "uniqueTraders": 5
+      },
+      "m15": {
+        "buys": 5,
+        "sells": 5,
+        "buyers": 4,
+        "sellers": 4,
+        "uniqueTraders": 8
+      },
+      "m30": {
+        "buys": 10,
+        "sells": 8,
+        "buyers": 9,
+        "sellers": 7,
+        "uniqueTraders": 15
+      },
+      "h1": {
+        "buys": 18,
+        "sells": 11,
+        "buyers": 14,
+        "sellers": 10,
+        "uniqueTraders": 21
+      },
+      "h6": {
+        "buys": 128,
+        "sells": 93,
+        "buyers": 62,
+        "sellers": 70,
+        "uniqueTraders": 115
+      },
+      "h24": {
+        "buys": 4108,
+        "sells": 3106,
+        "buyers": 1463,
+        "sellers": 1407,
+        "uniqueTraders": 1712
+      }
+    },
+    "poolCreatedAt": 1771922626000,
+    "ageHours": 6867.891135,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.001619587807,
+    "tokenFdvUsd": 1619368.75253182,
+    "tokenMarketCapUsd": 1619368.75466739,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 451269.24488054
+    },
+    "totalSupply": 999864746802348,
+    "holders": null,
+    "score": 82.4,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 78.8,
+        "inputs": {
+          "reserveUsd": 231793.1865
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 98.7,
+        "inputs": {
+          "volLiqRatio": 1.0894864549723984
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 50,
+        "inputs": {
+          "changeH1": -0.37,
+          "changeH6": -0.234,
+          "changeH24": 0.586,
+          "blended": 0.06
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 96.2,
+        "inputs": {
+          "avgShortMovePct": 0.6413333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 6867.891135
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 85.4,
+        "inputs": {
+          "uniqueTraders24h": 1712,
+          "buyRatio24h": 0.5694482949819795
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 9
+  },
+  {
+    "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+    "symbol": "mihao",
+    "name": "ni hao cat",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180225/large/g1i6vgqt2s0oe4tclnb3j8zbg8jz.?1794394690",
+    "poolAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+    "poolName": "mihao / SOL",
+    "source": "trending",
+    "priceUsd": 0.0030893933321757758,
+    "fdvUsd": 2906359.35330163,
+    "marketCapUsd": 2906359.35829249,
+    "reserveUsd": 214475.1019,
+    "volumeUsd": {
+      "m5": 30.8104945249,
+      "m15": 1510.2630529264,
+      "m30": 2991.7904166218,
+      "h1": 9708.3353593252,
+      "h6": 105509.76381121,
+      "h24": 530231.433103429
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": -2.033,
+      "m30": -0.935,
+      "h1": 4.414,
+      "h6": 3.706,
+      "h24": 3.923
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 23,
+        "sells": 10,
+        "buyers": 10,
+        "sellers": 10,
+        "uniqueTraders": 20
+      },
+      "m30": {
+        "buys": 53,
+        "sells": 33,
+        "buyers": 24,
+        "sellers": 27,
+        "uniqueTraders": 45
+      },
+      "h1": {
+        "buys": 166,
+        "sells": 141,
+        "buyers": 66,
+        "sellers": 75,
+        "uniqueTraders": 119
+      },
+      "h6": {
+        "buys": 950,
+        "sells": 566,
+        "buyers": 365,
+        "sellers": 302,
+        "uniqueTraders": 516
+      },
+      "h24": {
+        "buys": 5682,
+        "sells": 4181,
+        "buyers": 2179,
+        "sellers": 2027,
+        "uniqueTraders": 2746
+      }
+    },
+    "poolCreatedAt": 1792946595000,
+    "ageHours": 1027.8997458333333,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.003089393332,
+    "tokenFdvUsd": 2906481.65946516,
+    "tokenMarketCapUsd": 2906481.66445622,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 867983.415646732
+    },
+    "totalSupply": 940793659775979,
+    "holders": null,
+    "score": 82.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 77.7,
+        "inputs": {
+          "reserveUsd": 214475.1019
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 96.8,
+        "inputs": {
+          "volLiqRatio": 2.472228377122543
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 52,
+        "inputs": {
+          "changeH1": 4.414,
+          "changeH6": 3.706,
+          "changeH24": 3.923,
+          "blended": 3.9698
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 94.1,
+        "inputs": {
+          "avgShortMovePct": 0.9893333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 1027.8997458333333
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 90.5,
+        "inputs": {
+          "uniqueTraders24h": 2746,
+          "buyRatio24h": 0.5760924667950927
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 10
+  },
+  {
+    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+    "symbol": "pippin",
+    "name": "Pippin",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/51589/large/pippin_logo.png?1731570163",
+    "poolAddress": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
+    "poolName": "pippin / SOL",
+    "source": "trending",
+    "priceUsd": 0.01005141338584446,
+    "fdvUsd": 10050678.3060121,
+    "marketCapUsd": 10050678.3060121,
+    "reserveUsd": 2351710.5429,
+    "volumeUsd": {
+      "m5": 22.7854868967,
+      "m15": 2192.4414359624,
+      "m30": 2428.1192693194,
+      "h1": 11849.2373207137,
+      "h6": 179959.600898029,
+      "h24": 887619.301127448
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": -1.075,
+      "m30": -1.007,
+      "h1": -1.324,
+      "h6": -1.223,
+      "h24": 6.317
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 5,
+        "sells": 13,
+        "buyers": 2,
+        "sellers": 4,
+        "uniqueTraders": 5
+      },
+      "m30": {
+        "buys": 10,
+        "sells": 16,
+        "buyers": 5,
+        "sellers": 6,
+        "uniqueTraders": 9
+      },
+      "h1": {
+        "buys": 66,
+        "sells": 55,
+        "buyers": 12,
+        "sellers": 11,
+        "uniqueTraders": 18
+      },
+      "h6": {
+        "buys": 580,
+        "sells": 607,
+        "buyers": 67,
+        "sellers": 41,
+        "uniqueTraders": 86
+      },
+      "h24": {
+        "buys": 2968,
+        "sells": 2905,
+        "buyers": 212,
+        "sellers": 184,
+        "uniqueTraders": 309
+      }
+    },
+    "poolCreatedAt": 1777593605000,
+    "ageHours": 5292.619190555555,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.01010571354,
+    "tokenFdvUsd": 10104974.4875656,
+    "tokenMarketCapUsd": 10104974.4875656,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 890056.502900349
+    },
+    "totalSupply": 999926867599669,
+    "holders": null,
+    "score": 82,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 2351710.5429
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 78,
+        "inputs": {
+          "volLiqRatio": 0.3774356090749522
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 50.9,
+        "inputs": {
+          "changeH1": -1.324,
+          "changeH6": -1.223,
+          "changeH24": 6.317,
+          "blended": 1.7677500000000002
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 95.8,
+        "inputs": {
+          "avgShortMovePct": 0.694
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 5292.619190555555
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 68.5,
+        "inputs": {
+          "uniqueTraders24h": 309,
+          "buyRatio24h": 0.5053635280095352
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 11
+  },
+  {
+    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+    "symbol": "AgenC",
+    "name": "AgenC",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102172181/large/k7l6bhoes1whvey0xxraa9hyyxg3.?1772069604",
+    "poolAddress": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+    "poolName": "AgenC / SOL",
+    "source": "trending",
+    "priceUsd": 0.0011316935063986498,
+    "fdvUsd": 1131591.1799524,
+    "marketCapUsd": 1131591.1799524,
+    "reserveUsd": 128448.9883,
+    "volumeUsd": {
+      "m5": 19.9401302898,
+      "m15": 167.1825213432,
+      "m30": 1549.7449621035,
+      "h1": 2992.0483953413,
+      "h6": 35800.722043006,
+      "h24": 207233.898252718
+    },
+    "priceChangePct": {
+      "m5": 0.022,
+      "m15": -0.697,
+      "m30": 0.157,
+      "h1": -1.401,
+      "h6": 10.068,
+      "h24": 34.224
+    },
+    "transactions": {
+      "m5": {
+        "buys": 3,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 4,
+        "sells": 10,
+        "buyers": 2,
+        "sellers": 9,
+        "uniqueTraders": 10
+      },
+      "m30": {
+        "buys": 25,
+        "sells": 18,
+        "buyers": 13,
+        "sellers": 15,
+        "uniqueTraders": 23
+      },
+      "h1": {
+        "buys": 58,
+        "sells": 32,
+        "buyers": 37,
+        "sellers": 26,
+        "uniqueTraders": 53
+      },
+      "h6": {
+        "buys": 546,
+        "sells": 324,
+        "buyers": 214,
+        "sellers": 181,
+        "uniqueTraders": 299
+      },
+      "h24": {
+        "buys": 2670,
+        "sells": 1898,
+        "buyers": 842,
+        "sellers": 724,
+        "uniqueTraders": 997
+      }
+    },
+    "poolCreatedAt": 1777593927000,
+    "ageHours": 5292.529746111111,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.001131693506,
+    "tokenFdvUsd": 1131591.18035101,
+    "tokenMarketCapUsd": 1131591.18035101,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 323800.165834685
+    },
+    "totalSupply": 999909581483801,
+    "holders": null,
+    "score": 81.9,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 70.3,
+        "inputs": {
+          "reserveUsd": 128448.9883
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 99.9,
+        "inputs": {
+          "volLiqRatio": 1.6133556285294464
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 58.4,
+        "inputs": {
+          "changeH1": -1.401,
+          "changeH6": 10.068,
+          "changeH24": 34.224,
+          "blended": 16.863149999999997
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 98.2,
+        "inputs": {
+          "avgShortMovePct": 0.292
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 5292.529746111111
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 78.8,
+        "inputs": {
+          "uniqueTraders24h": 997,
+          "buyRatio24h": 0.5845008756567426
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 12
+  },
+  {
+    "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+    "symbol": "USELESS",
+    "name": "USELESS COIN",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
+    "poolAddress": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+    "poolName": "USELESS / SOL",
+    "source": "trending",
+    "priceUsd": 0.07779717635248302,
+    "fdvUsd": 77782499.6493736,
+    "marketCapUsd": 77849732.7222931,
+    "reserveUsd": 2273966.0012,
+    "volumeUsd": {
+      "m5": 1244.7046903861,
+      "m15": 3557.3044729581,
+      "m30": 5189.2541679636,
+      "h1": 11141.6620762645,
+      "h6": 377818.449746158,
+      "h24": 709950.079607604
+    },
+    "priceChangePct": {
+      "m5": -0.182,
+      "m15": -0.491,
+      "m30": -0.975,
+      "h1": -0.611,
+      "h6": -2.408,
+      "h24": -6.948
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 10,
+        "buyers": 0,
+        "sellers": 3,
+        "uniqueTraders": 3
+      },
+      "m15": {
+        "buys": 0,
+        "sells": 36,
+        "buyers": 0,
+        "sellers": 7,
+        "uniqueTraders": 7
+      },
+      "m30": {
+        "buys": 4,
+        "sells": 49,
+        "buyers": 3,
+        "sellers": 10,
+        "uniqueTraders": 11
+      },
+      "h1": {
+        "buys": 27,
+        "sells": 59,
+        "buyers": 8,
+        "sellers": 11,
+        "uniqueTraders": 15
+      },
+      "h6": {
+        "buys": 709,
+        "sells": 1022,
+        "buyers": 116,
+        "sellers": 131,
+        "uniqueTraders": 207
+      },
+      "h24": {
+        "buys": 1838,
+        "sells": 2493,
+        "buyers": 244,
+        "sellers": 305,
+        "uniqueTraders": 454
+      }
+    },
+    "poolCreatedAt": 1777593794000,
+    "ageHours": 5292.5666902777775,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.07779717635,
+    "tokenFdvUsd": 77725353.0091146,
+    "tokenMarketCapUsd": 77792536.6860357,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 1114734.6661995
+    },
+    "totalSupply": 999076787272548,
+    "holders": null,
+    "score": 80.7,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 2273966.0012
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 72.5,
+        "inputs": {
+          "volLiqRatio": 0.3122078690855336
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 48.1,
+        "inputs": {
+          "changeH1": -0.611,
+          "changeH6": -2.408,
+          "changeH24": -6.948,
+          "blended": -3.77475
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 96.7,
+        "inputs": {
+          "avgShortMovePct": 0.5493333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 5292.5666902777775
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 70.3,
+        "inputs": {
+          "uniqueTraders24h": 454,
+          "buyRatio24h": 0.4243823597321635
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 13
+  },
+  {
+    "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+    "symbol": "QST",
+    "name": "QuStream",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/54695/large/qstlogocoin.png?1741096558",
+    "poolAddress": "CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ",
+    "poolName": "QST / SOL",
+    "source": "trending",
+    "priceUsd": 0.002473531666345997,
+    "fdvUsd": 2473420.29398948,
+    "marketCapUsd": 2473420.29398948,
+    "reserveUsd": 159708.4164,
+    "volumeUsd": {
+      "m5": 141.7726593572,
+      "m15": 749.6025171633,
+      "m30": 1177.5337308103,
+      "h1": 2151.1542015976,
+      "h6": 30334.7845734121,
+      "h24": 293831.881965431
+    },
+    "priceChangePct": {
+      "m5": 0.684,
+      "m15": 0.12,
+      "m30": 0.412,
+      "h1": -2.434,
+      "h6": -2.167,
+      "h24": -21.302
+    },
+    "transactions": {
+      "m5": {
+        "buys": 2,
+        "sells": 0,
+        "buyers": 2,
+        "sellers": 0,
+        "uniqueTraders": 2
+      },
+      "m15": {
+        "buys": 9,
+        "sells": 5,
+        "buyers": 8,
+        "sellers": 5,
+        "uniqueTraders": 12
+      },
+      "m30": {
+        "buys": 13,
+        "sells": 10,
+        "buyers": 10,
+        "sellers": 9,
+        "uniqueTraders": 18
+      },
+      "h1": {
+        "buys": 21,
+        "sells": 14,
+        "buyers": 15,
+        "sellers": 12,
+        "uniqueTraders": 25
+      },
+      "h6": {
+        "buys": 170,
+        "sells": 252,
+        "buyers": 91,
+        "sellers": 147,
+        "uniqueTraders": 196
+      },
+      "h24": {
+        "buys": 1762,
+        "sells": 1821,
+        "buyers": 564,
+        "sellers": 588,
+        "uniqueTraders": 774
+      }
+    },
+    "poolCreatedAt": 1740423997000,
+    "ageHours": 15617.51030138889,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.002473531666,
+    "tokenFdvUsd": 2473420.29433546,
+    "tokenMarketCapUsd": 2473420.29433546,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 301038.902975589
+    },
+    "totalSupply": 999954974495759,
+    "holders": null,
+    "score": 79.8,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 73.4,
+        "inputs": {
+          "reserveUsd": 159708.4164
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 99.5,
+        "inputs": {
+          "volLiqRatio": 1.8398021130552704
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 45.1,
+        "inputs": {
+          "changeH1": -2.434,
+          "changeH6": -2.167,
+          "changeH24": -21.302,
+          "blended": -9.887749999999999
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 97.6,
+        "inputs": {
+          "avgShortMovePct": 0.4053333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 15617.51030138889
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 78.7,
+        "inputs": {
+          "uniqueTraders24h": 774,
+          "buyRatio24h": 0.4917666759698577
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 14
+  },
+  {
+    "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+    "symbol": "Pois",
+    "name": "Pois",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180479/large/18vhobd3fdm3lqkc24j7aardr33i.?1795935813",
+    "poolAddress": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+    "poolName": "Pois / SOL",
+    "source": "trending",
+    "priceUsd": 0.002312816474689458,
+    "fdvUsd": 2309062.45639578,
+    "marketCapUsd": 2309062.4563961,
+    "reserveUsd": 139268.4224,
+    "volumeUsd": {
+      "m5": 31.7326736939,
+      "m15": 2580.1764238249,
+      "m30": 4808.7521389608,
+      "h1": 11969.4554262523,
+      "h6": 184179.690973735,
+      "h24": 831636.483992434
+    },
+    "priceChangePct": {
+      "m5": -0.119,
+      "m15": 1.15,
+      "m30": 1.496,
+      "h1": 1.604,
+      "h6": 2.83,
+      "h24": 52.599
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 3,
+        "buyers": 0,
+        "sellers": 3,
+        "uniqueTraders": 3
+      },
+      "m15": {
+        "buys": 18,
+        "sells": 29,
+        "buyers": 13,
+        "sellers": 21,
+        "uniqueTraders": 33
+      },
+      "m30": {
+        "buys": 42,
+        "sells": 91,
+        "buyers": 33,
+        "sellers": 59,
+        "uniqueTraders": 87
+      },
+      "h1": {
+        "buys": 111,
+        "sells": 145,
+        "buyers": 80,
+        "sellers": 99,
+        "uniqueTraders": 168
+      },
+      "h6": {
+        "buys": 1455,
+        "sells": 1416,
+        "buyers": 785,
+        "sellers": 824,
+        "uniqueTraders": 1267
+      },
+      "h24": {
+        "buys": 8730,
+        "sells": 6133,
+        "buyers": 2849,
+        "sellers": 2525,
+        "uniqueTraders": 3947
+      }
+    },
+    "poolCreatedAt": 1758777981000,
+    "ageHours": 10519.1814125,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.002314227499,
+    "tokenFdvUsd": 2310471.18965291,
+    "tokenMarketCapUsd": 2310471.18965323,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 1186154.0230432
+    },
+    "totalSupply": 998376862736494,
+    "holders": null,
+    "score": 79.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 71.5,
+        "inputs": {
+          "reserveUsd": 139268.4224
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 77.9,
+        "inputs": {
+          "volLiqRatio": 5.971464813494102
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 61.2,
+        "inputs": {
+          "changeH1": 1.604,
+          "changeH6": 2.83,
+          "changeH24": 52.599,
+          "blended": 22.4311
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 94.5,
+        "inputs": {
+          "avgShortMovePct": 0.9216666666666665
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 10519.1814125
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 94.2,
+        "inputs": {
+          "uniqueTraders24h": 3947,
+          "buyRatio24h": 0.5873645966493979
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 15
+  },
+  {
+    "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
+    "symbol": "neet",
+    "name": "NotInEmploymentEducationTraining",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/55411/large/neet.jpg?1745850587",
+    "poolAddress": "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy",
+    "poolName": "neet / SOL",
+    "source": "trending",
+    "priceUsd": 0.020885486999100783,
+    "fdvUsd": 20880174.7189738,
+    "marketCapUsd": 20880174.9424536,
+    "reserveUsd": 1171702.7183,
+    "volumeUsd": {
+      "m5": 60.8900377055,
+      "m15": 1613.7107154288,
+      "m30": 1731.6859482133,
+      "h1": 6807.5963596303,
+      "h6": 36443.0681050555,
+      "h24": 237953.343372264
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": -0.004,
+      "m30": -0.096,
+      "h1": -1.529,
+      "h6": 1.361,
+      "h24": -0.083
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 26,
+        "sells": 19,
+        "buyers": 19,
+        "sellers": 16,
+        "uniqueTraders": 20
+      },
+      "m30": {
+        "buys": 30,
+        "sells": 19,
+        "buyers": 23,
+        "sellers": 16,
+        "uniqueTraders": 24
+      },
+      "h1": {
+        "buys": 62,
+        "sells": 42,
+        "buyers": 44,
+        "sellers": 34,
+        "uniqueTraders": 57
+      },
+      "h6": {
+        "buys": 199,
+        "sells": 223,
+        "buyers": 130,
+        "sellers": 107,
+        "uniqueTraders": 174
+      },
+      "h24": {
+        "buys": 1663,
+        "sells": 1257,
+        "buyers": 489,
+        "sellers": 423,
+        "uniqueTraders": 623
+      }
+    },
+    "poolCreatedAt": 1777593699000,
+    "ageHours": 5292.593079444445,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.020885487,
+    "tokenFdvUsd": 20880174.7180748,
+    "tokenMarketCapUsd": 20880174.9415547,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 373348.663308559
+    },
+    "totalSupply": 999745647251307,
+    "holders": null,
+    "score": 79.2,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 1171702.7183
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 59.3,
+        "inputs": {
+          "volLiqRatio": 0.20308337571965843
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 50,
+        "inputs": {
+          "changeH1": -1.529,
+          "changeH6": 1.361,
+          "changeH24": -0.083,
+          "blended": 0.06089999999999996
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 99.8,
+        "inputs": {
+          "avgShortMovePct": 0.03333333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 5292.593079444445
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 74,
+        "inputs": {
+          "uniqueTraders24h": 623,
+          "buyRatio24h": 0.5695205479452055
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 16
+  },
+  {
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "symbol": "$WIF",
+    "name": "dogwifhat",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+    "poolAddress": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+    "poolName": "$WIF / SOL",
+    "source": "trending",
+    "priceUsd": 0.12443696020930758,
+    "fdvUsd": 124292144.332278,
+    "marketCapUsd": 124303363.684034,
+    "reserveUsd": 3514545.1458,
+    "volumeUsd": {
+      "m5": 2658.9989066552,
+      "m15": 4789.8825734163,
+      "m30": 6522.7541736633,
+      "h1": 14803.0607239324,
+      "h6": 128148.203454714,
+      "h24": 648305.757180793
+    },
+    "priceChangePct": {
+      "m5": -0.182,
+      "m15": -0.628,
+      "m30": -0.8,
+      "h1": -0.965,
+      "h6": -1.895,
+      "h24": 0.627
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 9,
+        "buyers": 0,
+        "sellers": 2,
+        "uniqueTraders": 2
+      },
+      "m15": {
+        "buys": 0,
+        "sells": 33,
+        "buyers": 0,
+        "sellers": 4,
+        "uniqueTraders": 4
+      },
+      "m30": {
+        "buys": 0,
+        "sells": 53,
+        "buyers": 0,
+        "sellers": 4,
+        "uniqueTraders": 4
+      },
+      "h1": {
+        "buys": 51,
+        "sells": 83,
+        "buyers": 8,
+        "sellers": 6,
+        "uniqueTraders": 12
+      },
+      "h6": {
+        "buys": 773,
+        "sells": 753,
+        "buyers": 227,
+        "sellers": 242,
+        "uniqueTraders": 270
+      },
+      "h24": {
+        "buys": 3586,
+        "sells": 3652,
+        "buyers": 802,
+        "sellers": 850,
+        "uniqueTraders": 973
+      }
+    },
+    "poolCreatedAt": 1700511004000,
+    "ageHours": 26704.452801666666,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.1244369602,
+    "tokenFdvUsd": 124292144.341575,
+    "tokenMarketCapUsd": 124303363.693331,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 1135490.91371859
+    },
+    "totalSupply": 998836231072430,
+    "holders": null,
+    "score": 78.9,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 3514545.1458
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 56.4,
+        "inputs": {
+          "volLiqRatio": 0.18446363050864212
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 49.7,
+        "inputs": {
+          "changeH1": -0.965,
+          "changeH6": -1.895,
+          "changeH24": 0.627,
+          "blended": -0.6537
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 96.8,
+        "inputs": {
+          "avgShortMovePct": 0.5366666666666667
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 26704.452801666666
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 81.4,
+        "inputs": {
+          "uniqueTraders24h": 973,
+          "buyRatio24h": 0.49544072948328266
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 17
+  },
+  {
+    "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+    "symbol": "Fartcoin",
+    "name": "Fartcoin",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/50891/large/fart.jpg?1729503972",
+    "poolAddress": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+    "poolName": "Fartcoin / SOL",
+    "source": "trending",
+    "priceUsd": 0.062434769856352275,
+    "fdvUsd": 62471551.48957,
+    "marketCapUsd": 62471551.4896153,
+    "reserveUsd": 3832302.4256,
+    "volumeUsd": {
+      "m5": 3877.2229774165,
+      "m15": 6825.9225849815,
+      "m30": 8932.0050159693,
+      "h1": 20462.8923131969,
+      "h6": 208571.91383739,
+      "h24": 669857.210535503
+    },
+    "priceChangePct": {
+      "m5": 0.34,
+      "m15": 0.451,
+      "m30": -0.326,
+      "h1": 0.172,
+      "h6": 1.549,
+      "h24": 4.64
+    },
+    "transactions": {
+      "m5": {
+        "buys": 12,
+        "sells": 0,
+        "buyers": 4,
+        "sellers": 0,
+        "uniqueTraders": 4
+      },
+      "m15": {
+        "buys": 12,
+        "sells": 11,
+        "buyers": 4,
+        "sellers": 2,
+        "uniqueTraders": 4
+      },
+      "m30": {
+        "buys": 14,
+        "sells": 21,
+        "buyers": 5,
+        "sellers": 3,
+        "uniqueTraders": 6
+      },
+      "h1": {
+        "buys": 54,
+        "sells": 31,
+        "buyers": 13,
+        "sellers": 5,
+        "uniqueTraders": 16
+      },
+      "h6": {
+        "buys": 376,
+        "sells": 348,
+        "buyers": 68,
+        "sellers": 59,
+        "uniqueTraders": 106
+      },
+      "h24": {
+        "buys": 1149,
+        "sells": 1246,
+        "buyers": 139,
+        "sellers": 125,
+        "uniqueTraders": 220
+      }
+    },
+    "poolCreatedAt": 1729231787000,
+    "ageHours": 18726.457523611112,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.06243476986,
+    "tokenFdvUsd": 62429367.0466293,
+    "tokenMarketCapUsd": 62429367.0467256,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 824206.31266645
+    },
+    "totalSupply": 999913464729102,
+    "holders": null,
+    "score": 77.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 100,
+        "inputs": {
+          "reserveUsd": 3832302.4256
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 54.7,
+        "inputs": {
+          "volLiqRatio": 0.17479236660990488
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 51.2,
+        "inputs": {
+          "changeH1": 0.172,
+          "changeH6": 1.549,
+          "changeH24": 4.64,
+          "blended": 2.44115
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 97.8,
+        "inputs": {
+          "avgShortMovePct": 0.37233333333333335
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 18726.457523611112
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 64.1,
+        "inputs": {
+          "uniqueTraders24h": 220,
+          "buyRatio24h": 0.47974947807933194
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 18
+  },
+  {
+    "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+    "symbol": "JOB",
+    "name": "DogWifJob",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179816/large/dogwifjob.jpg?1793164905",
+    "poolAddress": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+    "poolName": "JOB / SOL",
+    "source": "trending",
+    "priceUsd": 0.004336951951391987,
+    "fdvUsd": 4198505.56742063,
+    "marketCapUsd": 4198561.26098851,
+    "reserveUsd": 232941.4785,
+    "volumeUsd": {
+      "m5": 1242.6881776003,
+      "m15": 8399.5474520562,
+      "m30": 14842.2647125208,
+      "h1": 29857.5198588474,
+      "h6": 285732.260471765,
+      "h24": 1104473.03067797
+    },
+    "priceChangePct": {
+      "m5": -0.64,
+      "m15": -1.588,
+      "m30": -3.823,
+      "h1": -7.788,
+      "h6": -3.465,
+      "h24": -10.307
+    },
+    "transactions": {
+      "m5": {
+        "buys": 8,
+        "sells": 15,
+        "buyers": 7,
+        "sellers": 14,
+        "uniqueTraders": 18
+      },
+      "m15": {
+        "buys": 67,
+        "sells": 92,
+        "buyers": 51,
+        "sellers": 65,
+        "uniqueTraders": 89
+      },
+      "m30": {
+        "buys": 141,
+        "sells": 230,
+        "buyers": 81,
+        "sellers": 139,
+        "uniqueTraders": 157
+      },
+      "h1": {
+        "buys": 327,
+        "sells": 427,
+        "buyers": 118,
+        "sellers": 176,
+        "uniqueTraders": 198
+      },
+      "h6": {
+        "buys": 2540,
+        "sells": 2356,
+        "buyers": 232,
+        "sellers": 272,
+        "uniqueTraders": 340
+      },
+      "h24": {
+        "buys": 10123,
+        "sells": 9730,
+        "buyers": 717,
+        "sellers": 752,
+        "uniqueTraders": 932
+      }
+    },
+    "poolCreatedAt": 1793128408000,
+    "ageHours": 977.396135,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.004294425188,
+    "tokenFdvUsd": 4183150.83670984,
+    "tokenMarketCapUsd": 4183206.32659578,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 1139250.00665327
+    },
+    "totalSupply": 974088650623213,
+    "holders": null,
+    "score": 77.1,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 78.9,
+        "inputs": {
+          "reserveUsd": 232941.4785
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 84.1,
+        "inputs": {
+          "volLiqRatio": 4.741418478967756
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 46.4,
+        "inputs": {
+          "changeH1": -7.788,
+          "changeH6": -3.465,
+          "changeH24": -10.307,
+          "blended": -7.2825500000000005
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 87.9,
+        "inputs": {
+          "avgShortMovePct": 2.017
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 977.396135
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 80.7,
+        "inputs": {
+          "uniqueTraders24h": 932,
+          "buyRatio24h": 0.5098977484511157
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 19
+  },
+  {
+    "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+    "symbol": "AVA",
+    "name": "Ava AI",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/51935/large/7VZQ0qhB_400x400_%282%29.jpg?1732206907",
+    "poolAddress": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+    "poolName": "AVA / SOL",
+    "source": "trending",
+    "priceUsd": 0.0070625025237850995,
+    "fdvUsd": 7056780.36212686,
+    "marketCapUsd": 7056780.36261849,
+    "reserveUsd": 916181.6817,
+    "volumeUsd": {
+      "m5": 1840.4813047689,
+      "m15": 14303.1601392414,
+      "m30": 28601.3263783454,
+      "h1": 43485.3138437096,
+      "h6": 293909.98713489,
+      "h24": 9892502.49094655
+    },
+    "priceChangePct": {
+      "m5": -0.628,
+      "m15": -2.963,
+      "m30": -4.796,
+      "h1": -6.96,
+      "h6": -19.958,
+      "h24": -20.42
+    },
+    "transactions": {
+      "m5": {
+        "buys": 12,
+        "sells": 16,
+        "buyers": 3,
+        "sellers": 3,
+        "uniqueTraders": 5
+      },
+      "m15": {
+        "buys": 93,
+        "sells": 102,
+        "buyers": 32,
+        "sellers": 13,
+        "uniqueTraders": 40
+      },
+      "m30": {
+        "buys": 201,
+        "sells": 183,
+        "buyers": 59,
+        "sellers": 26,
+        "uniqueTraders": 75
+      },
+      "h1": {
+        "buys": 336,
+        "sells": 299,
+        "buyers": 71,
+        "sellers": 33,
+        "uniqueTraders": 87
+      },
+      "h6": {
+        "buys": 1937,
+        "sells": 1906,
+        "buyers": 185,
+        "sellers": 160,
+        "uniqueTraders": 267
+      },
+      "h24": {
+        "buys": 28621,
+        "sells": 26203,
+        "buyers": 1141,
+        "sellers": 1065,
+        "uniqueTraders": 1536
+      }
+    },
+    "poolCreatedAt": 1731524625000,
+    "ageHours": 18089.558079166665,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.007062502524,
+    "tokenFdvUsd": 7056780.36191214,
+    "tokenMarketCapUsd": 7056780.36240376,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 9900536.46078755
+    },
+    "totalSupply": 999189782679200,
+    "holders": null,
+    "score": 76.1,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 98.7,
+        "inputs": {
+          "reserveUsd": 916181.6817
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 60.1,
+        "inputs": {
+          "volLiqRatio": 10.797533599002703
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 41.6,
+        "inputs": {
+          "changeH1": -6.96,
+          "changeH6": -19.958,
+          "changeH24": -20.42,
+          "blended": -16.8933
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 83.2,
+        "inputs": {
+          "avgShortMovePct": 2.795666666666667
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 18089.558079166665
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 85.9,
+        "inputs": {
+          "uniqueTraders24h": 1536,
+          "buyRatio24h": 0.5220523858164308
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 20
+  },
+  {
+    "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+    "symbol": "QI",
+    "name": "Quantum Inu",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179372/large/04a7hhafp6m3mhze5s59jiq5w9i2.?1791614028",
+    "poolAddress": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+    "poolName": "QI / SOL",
+    "source": "trending",
+    "priceUsd": 0.0008526760734538001,
+    "fdvUsd": 812263.265819562,
+    "marketCapUsd": 812264.09572574,
+    "reserveUsd": 102780.731,
+    "volumeUsd": {
+      "m5": 86.0437131897,
+      "m15": 2202.2082834785,
+      "m30": 5072.861154519,
+      "h1": 7535.7403152164,
+      "h6": 56993.9801247805,
+      "h24": 452204.875922283
+    },
+    "priceChangePct": {
+      "m5": 1.426,
+      "m15": -2.253,
+      "m30": -3.786,
+      "h1": -6.995,
+      "h6": 7.917,
+      "h24": -5.569
+    },
+    "transactions": {
+      "m5": {
+        "buys": 2,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "uniqueTraders": 3
+      },
+      "m15": {
+        "buys": 34,
+        "sells": 20,
+        "buyers": 19,
+        "sellers": 18,
+        "uniqueTraders": 35
+      },
+      "m30": {
+        "buys": 65,
+        "sells": 32,
+        "buyers": 38,
+        "sellers": 29,
+        "uniqueTraders": 62
+      },
+      "h1": {
+        "buys": 94,
+        "sells": 62,
+        "buyers": 59,
+        "sellers": 55,
+        "uniqueTraders": 103
+      },
+      "h6": {
+        "buys": 467,
+        "sells": 555,
+        "buyers": 246,
+        "sellers": 381,
+        "uniqueTraders": 533
+      },
+      "h24": {
+        "buys": 3981,
+        "sells": 3700,
+        "buyers": 1340,
+        "sellers": 1549,
+        "uniqueTraders": 2117
+      }
+    },
+    "poolCreatedAt": 1791521287000,
+    "ageHours": 1423.8186347222222,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0008538203572,
+    "tokenFdvUsd": 813353.315920433,
+    "tokenMarketCapUsd": 813354.146940337,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 587483.656360456
+    },
+    "totalSupply": 952604735917411,
+    "holders": null,
+    "score": 75.6,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 67.1,
+        "inputs": {
+          "reserveUsd": 102780.731
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 86,
+        "inputs": {
+          "volLiqRatio": 4.399704803834125
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 49.4,
+        "inputs": {
+          "changeH1": -6.995,
+          "changeH6": 7.917,
+          "changeH24": -5.569,
+          "blended": -1.2054000000000007
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 85.1,
+        "inputs": {
+          "avgShortMovePct": 2.4883333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 1423.8186347222222
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 89.7,
+        "inputs": {
+          "uniqueTraders24h": 2117,
+          "buyRatio24h": 0.5182918890769431
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 21
+  },
+  {
+    "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+    "symbol": "PumpFrog",
+    "name": "PumpFrog",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/yojssgmenlh18evquxeenv1qs5kt",
+    "poolAddress": "4jMyuPXzdcK9y2h3RZVNYLvyqvE1RighzCsbwQYVt6NR",
+    "poolName": "PumpFrog / SOL",
+    "source": "trending",
+    "priceUsd": 0.001995325385413441,
+    "fdvUsd": 1968016.89928084,
+    "marketCapUsd": null,
+    "reserveUsd": 96958.6414,
+    "volumeUsd": {
+      "m5": 1618.7983610971,
+      "m15": 10664.6515864554,
+      "m30": 27861.4797227888,
+      "h1": 55790.122487799,
+      "h6": 414263.822221742,
+      "h24": 1522168.79155816
+    },
+    "priceChangePct": {
+      "m5": 1.307,
+      "m15": 0.263,
+      "m30": -1.965,
+      "h1": -2.65,
+      "h6": 43.994,
+      "h24": 596.212
+    },
+    "transactions": {
+      "m5": {
+        "buys": 399,
+        "sells": 242,
+        "buyers": 157,
+        "sellers": 78,
+        "uniqueTraders": 182
+      },
+      "m15": {
+        "buys": 2573,
+        "sells": 1552,
+        "buyers": 781,
+        "sellers": 406,
+        "uniqueTraders": 836
+      },
+      "m30": {
+        "buys": 5673,
+        "sells": 3498,
+        "buyers": 1391,
+        "sellers": 841,
+        "uniqueTraders": 1450
+      },
+      "h1": {
+        "buys": 11988,
+        "sells": 7200,
+        "buyers": 2472,
+        "sellers": 1475,
+        "uniqueTraders": 2578
+      },
+      "h6": {
+        "buys": 65662,
+        "sells": 53266,
+        "buyers": 5315,
+        "sellers": 4949,
+        "uniqueTraders": 5570
+      },
+      "h24": {
+        "buys": 124537,
+        "sells": 97805,
+        "buyers": 6799,
+        "sellers": 5351,
+        "uniqueTraders": 6820
+      }
+    },
+    "poolCreatedAt": 1796609500000,
+    "ageHours": 10.426134722222223,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.001971635037,
+    "tokenFdvUsd": 1965234.72007029,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 1524066.8525276
+    },
+    "totalSupply": 996753802462101,
+    "holders": null,
+    "score": 75.6,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 66.2,
+        "inputs": {
+          "reserveUsd": 96958.6414
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 48.7,
+        "inputs": {
+          "volLiqRatio": 15.699155532496562
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 97.4,
+        "inputs": {
+          "changeH1": -2.65,
+          "changeH6": 43.994,
+          "changeH24": 596.212,
+          "blended": 94.7354
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 92.9,
+        "inputs": {
+          "avgShortMovePct": 1.1783333333333335
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 60.6,
+        "inputs": {
+          "ageHours": 10.426134722222223
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 97.8,
+        "inputs": {
+          "uniqueTraders24h": 6820,
+          "buyRatio24h": 0.5601145982315532
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 22
+  },
+  {
+    "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+    "symbol": "FLOAT",
+    "name": "FLOAT",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179914/large/b8o2ikjsmltstd4cpe8dd88pfdk1.?1793346521",
+    "poolAddress": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
+    "poolName": "FLOAT / SOL",
+    "source": "trending",
+    "priceUsd": 0.0012618482720256105,
+    "fdvUsd": 1041000.48049839,
+    "marketCapUsd": 1041000.57165522,
+    "reserveUsd": 180623.8969,
+    "volumeUsd": {
+      "m5": 0,
+      "m15": 255.6158283864,
+      "m30": 420.416274777,
+      "h1": 1013.6679946221,
+      "h6": 15211.2514364364,
+      "h24": 74402.8943997471
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 2.668,
+      "m30": 2.341,
+      "h1": -0.072,
+      "h6": 5.04,
+      "h24": 0.234
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 0,
+        "buyers": 0,
+        "sellers": 0,
+        "uniqueTraders": 0
+      },
+      "m15": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "uniqueTraders": 2
+      },
+      "m30": {
+        "buys": 1,
+        "sells": 2,
+        "buyers": 1,
+        "sellers": 2,
+        "uniqueTraders": 3
+      },
+      "h1": {
+        "buys": 2,
+        "sells": 8,
+        "buyers": 2,
+        "sellers": 7,
+        "uniqueTraders": 8
+      },
+      "h6": {
+        "buys": 70,
+        "sells": 46,
+        "buyers": 42,
+        "sellers": 40,
+        "uniqueTraders": 70
+      },
+      "h24": {
+        "buys": 394,
+        "sells": 287,
+        "buyers": 182,
+        "sellers": 160,
+        "uniqueTraders": 290
+      }
+    },
+    "poolCreatedAt": 1793225743000,
+    "ageHours": 950.358635,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.001261848272,
+    "tokenFdvUsd": 1041000.48051952,
+    "tokenMarketCapUsd": 1041000.57167634,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 140624.473325932
+    },
+    "totalSupply": 824980707742642,
+    "holders": null,
+    "score": 75.1,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 75.2,
+        "inputs": {
+          "reserveUsd": 180623.8969
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 80.4,
+        "inputs": {
+          "volLiqRatio": 0.41192165420359234
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 50.9,
+        "inputs": {
+          "changeH1": -0.072,
+          "changeH6": 5.04,
+          "changeH24": 0.234,
+          "blended": 1.8396
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 90,
+        "inputs": {
+          "avgShortMovePct": 1.6696666666666669
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 950.358635
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 65.1,
+        "inputs": {
+          "uniqueTraders24h": 290,
+          "buyRatio24h": 0.57856093979442
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 23
+  },
+  {
+    "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+    "symbol": "STRK",
+    "name": "STRK",
+    "decimals": 9,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+    "poolAddress": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
+    "poolName": "STRK / USDC",
+    "source": "trending",
+    "priceUsd": 0.05427195362388978,
+    "fdvUsd": 2085980.98350351,
+    "marketCapUsd": 429237199.846088,
+    "reserveUsd": 217608.2792,
+    "volumeUsd": {
+      "m5": 371.7088070982,
+      "m15": 1213.8682792294,
+      "m30": 1769.3779468895,
+      "h1": 4190.1245692988,
+      "h6": 782867.338944683,
+      "h24": 2601865.1461316
+    },
+    "priceChangePct": {
+      "m5": -0.378,
+      "m15": -0.38,
+      "m30": -0.457,
+      "h1": 0.027,
+      "h6": -9.824,
+      "h24": -14.773
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 2,
+        "buyers": 1,
+        "sellers": 2,
+        "uniqueTraders": 3
+      },
+      "m15": {
+        "buys": 3,
+        "sells": 7,
+        "buyers": 3,
+        "sellers": 4,
+        "uniqueTraders": 7
+      },
+      "m30": {
+        "buys": 4,
+        "sells": 10,
+        "buyers": 4,
+        "sellers": 4,
+        "uniqueTraders": 7
+      },
+      "h1": {
+        "buys": 15,
+        "sells": 19,
+        "buyers": 12,
+        "sellers": 8,
+        "uniqueTraders": 17
+      },
+      "h6": {
+        "buys": 605,
+        "sells": 1036,
+        "buyers": 190,
+        "sellers": 196,
+        "uniqueTraders": 274
+      },
+      "h24": {
+        "buys": 6287,
+        "sells": 7688,
+        "buyers": 1727,
+        "sellers": 1691,
+        "uniqueTraders": 2288
+      }
+    },
+    "poolCreatedAt": 1768497687000,
+    "ageHours": 7819.263079166667,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.05427195362,
+    "tokenFdvUsd": 2085147.77407309,
+    "tokenMarketCapUsd": 429065748.387216,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 6980462.95481518
+    },
+    "totalSupply": 38420355908382830,
+    "holders": null,
+    "score": 73.5,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 77.9,
+        "inputs": {
+          "reserveUsd": 217608.2792
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 57,
+        "inputs": {
+          "volLiqRatio": 11.956645931381455
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 45.3,
+        "inputs": {
+          "changeH1": 0.027,
+          "changeH6": -9.824,
+          "changeH24": -14.773,
+          "blended": -9.34085
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 97.6,
+        "inputs": {
+          "avgShortMovePct": 0.405
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 7819.263079166667
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 89.4,
+        "inputs": {
+          "uniqueTraders24h": 2288,
+          "buyRatio24h": 0.4498747763864043
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 24
+  },
+  {
+    "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+    "symbol": "Suzy",
+    "name": "หมูชาซู",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/m7sg86cifn4j160j6zjeag93oqmj",
+    "poolAddress": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+    "poolName": "Suzy / SOL",
+    "source": "trending",
+    "priceUsd": 0.00045280875900430295,
+    "fdvUsd": 443774.829830436,
+    "marketCapUsd": null,
+    "reserveUsd": 50723.5472,
+    "volumeUsd": {
+      "m5": 164.5483268271,
+      "m15": 417.4541335335,
+      "m30": 3180.5322061644,
+      "h1": 8735.8374349054,
+      "h6": 29830.4141847811,
+      "h24": 241707.162868263
+    },
+    "priceChangePct": {
+      "m5": -0.754,
+      "m15": -0.339,
+      "m30": 3.903,
+      "h1": -4.162,
+      "h6": -16.458,
+      "h24": 40.895
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 4,
+        "buyers": 1,
+        "sellers": 4,
+        "uniqueTraders": 5
+      },
+      "m15": {
+        "buys": 5,
+        "sells": 10,
+        "buyers": 5,
+        "sellers": 10,
+        "uniqueTraders": 15
+      },
+      "m30": {
+        "buys": 33,
+        "sells": 36,
+        "buyers": 29,
+        "sellers": 31,
+        "uniqueTraders": 58
+      },
+      "h1": {
+        "buys": 105,
+        "sells": 79,
+        "buyers": 88,
+        "sellers": 51,
+        "uniqueTraders": 126
+      },
+      "h6": {
+        "buys": 418,
+        "sells": 316,
+        "buyers": 234,
+        "sellers": 189,
+        "uniqueTraders": 339
+      },
+      "h24": {
+        "buys": 2255,
+        "sells": 2130,
+        "buyers": 812,
+        "sellers": 828,
+        "uniqueTraders": 1118
+      }
+    },
+    "poolCreatedAt": 1796387450000,
+    "ageHours": 72.10669055555556,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0004438309652,
+    "tokenFdvUsd": 440433.795988891,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 265411.382831508
+    },
+    "totalSupply": 992345804014883,
+    "holders": null,
+    "score": 72.5,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 56.8,
+        "inputs": {
+          "reserveUsd": 50723.5472
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 84,
+        "inputs": {
+          "volLiqRatio": 4.765186510226221
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 54.8,
+        "inputs": {
+          "changeH1": -4.162,
+          "changeH6": -16.458,
+          "changeH24": 40.895,
+          "blended": 9.557200000000002
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 90,
+        "inputs": {
+          "avgShortMovePct": 1.6653333333333336
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 87.7,
+        "inputs": {
+          "ageHours": 72.10669055555556
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 82.6,
+        "inputs": {
+          "uniqueTraders24h": 1118,
+          "buyRatio24h": 0.5142531356898518
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 25
+  },
+  {
+    "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+    "symbol": "JIMMY",
+    "name": "Jimmy Rustles",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180412/large/ivxggoguvrnxuj1wnbtft1xw6u4g.?1795532164",
+    "poolAddress": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+    "poolName": "JIMMY / SOL",
+    "source": "trending",
+    "priceUsd": 0.0001300889624318984,
+    "fdvUsd": 121417.733374397,
+    "marketCapUsd": 121417.733374397,
+    "reserveUsd": 33291.2736,
+    "volumeUsd": {
+      "m5": 2.5991370175,
+      "m15": 55.8896488795,
+      "m30": 1234.4471518438,
+      "h1": 1568.9212302963,
+      "h6": 10925.3434341293,
+      "h24": 87606.9483154259
+    },
+    "priceChangePct": {
+      "m5": 1.331,
+      "m15": 1.135,
+      "m30": -2.416,
+      "h1": -6.758,
+      "h6": 0.275,
+      "h24": -12.79
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 1,
+        "buyers": 1,
+        "sellers": 1,
+        "uniqueTraders": 2
+      },
+      "m15": {
+        "buys": 5,
+        "sells": 5,
+        "buyers": 5,
+        "sellers": 5,
+        "uniqueTraders": 10
+      },
+      "m30": {
+        "buys": 34,
+        "sells": 16,
+        "buyers": 24,
+        "sellers": 14,
+        "uniqueTraders": 37
+      },
+      "h1": {
+        "buys": 40,
+        "sells": 26,
+        "buyers": 29,
+        "sellers": 20,
+        "uniqueTraders": 47
+      },
+      "h6": {
+        "buys": 195,
+        "sells": 184,
+        "buyers": 90,
+        "sellers": 115,
+        "uniqueTraders": 165
+      },
+      "h24": {
+        "buys": 1392,
+        "sells": 1130,
+        "buyers": 498,
+        "sellers": 493,
+        "uniqueTraders": 664
+      }
+    },
+    "poolCreatedAt": 1795468271000,
+    "ageHours": 327.43419027777776,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001300889624,
+    "tokenFdvUsd": 121474.524154293,
+    "tokenMarketCapUsd": 121474.524154293,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 93914.4262078575
+    },
+    "totalSupply": 933780405988593,
+    "holders": null,
+    "score": 72.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 50.7,
+        "inputs": {
+          "reserveUsd": 33291.2736
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 96,
+        "inputs": {
+          "volLiqRatio": 2.631528891565924
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 46.6,
+        "inputs": {
+          "changeH1": -6.758,
+          "changeH6": 0.275,
+          "changeH24": -12.79,
+          "blended": -6.70925
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 90.2,
+        "inputs": {
+          "avgShortMovePct": 1.6273333333333333
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 327.43419027777776
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 75.4,
+        "inputs": {
+          "uniqueTraders24h": 664,
+          "buyRatio24h": 0.5519429024583664
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 26
+  },
+  {
+    "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+    "symbol": "PQC",
+    "name": "pqc.market",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102179350/large/un2nr7zfodojkm1rxzfkbksmdfmc.?1791529834",
+    "poolAddress": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+    "poolName": "PQC / SOL",
+    "source": "trending",
+    "priceUsd": 0.00016668474532842957,
+    "fdvUsd": 161360.743673982,
+    "marketCapUsd": 161360.743673982,
+    "reserveUsd": 46538.1713,
+    "volumeUsd": {
+      "m5": 178.4638209132,
+      "m15": 1600.089956277,
+      "m30": 2216.3135544254,
+      "h1": 2632.6240791983,
+      "h6": 16078.4924865077,
+      "h24": 129300.04609655
+    },
+    "priceChangePct": {
+      "m5": 1.134,
+      "m15": 7.124,
+      "m30": 6.604,
+      "h1": 4.564,
+      "h6": 14.276,
+      "h24": -5.676
+    },
+    "transactions": {
+      "m5": {
+        "buys": 3,
+        "sells": 0,
+        "buyers": 3,
+        "sellers": 0,
+        "uniqueTraders": 3
+      },
+      "m15": {
+        "buys": 6,
+        "sells": 12,
+        "buyers": 6,
+        "sellers": 10,
+        "uniqueTraders": 15
+      },
+      "m30": {
+        "buys": 8,
+        "sells": 29,
+        "buyers": 8,
+        "sellers": 17,
+        "uniqueTraders": 23
+      },
+      "h1": {
+        "buys": 17,
+        "sells": 42,
+        "buyers": 16,
+        "sellers": 25,
+        "uniqueTraders": 37
+      },
+      "h6": {
+        "buys": 217,
+        "sells": 216,
+        "buyers": 121,
+        "sellers": 136,
+        "uniqueTraders": 198
+      },
+      "h24": {
+        "buys": 1739,
+        "sells": 1263,
+        "buyers": 581,
+        "sellers": 534,
+        "uniqueTraders": 765
+      }
+    },
+    "poolCreatedAt": 1791427444000,
+    "ageHours": 1449.8861347222223,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001663776614,
+    "tokenFdvUsd": 159162.08484276,
+    "tokenMarketCapUsd": 159162.084842761,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 137189.803004564
+    },
+    "totalSupply": 956631338164108,
+    "holders": null,
+    "score": 71.5,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 55.6,
+        "inputs": {
+          "reserveUsd": 46538.1713
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 95.2,
+        "inputs": {
+          "volLiqRatio": 2.778365425298737
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 51.9,
+        "inputs": {
+          "changeH1": 4.564,
+          "changeH6": 14.276,
+          "changeH24": -5.676,
+          "blended": 3.8672
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 70.3,
+        "inputs": {
+          "avgShortMovePct": 4.954
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 1449.8861347222223
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 76,
+        "inputs": {
+          "uniqueTraders24h": 765,
+          "buyRatio24h": 0.5792804796802132
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 27
+  },
+  {
+    "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+    "symbol": "Blip",
+    "name": "Blip",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180560/large/Blip.png?1796628674",
+    "poolAddress": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+    "poolName": "Blip / WBTC",
+    "source": "trending",
+    "priceUsd": 0.0005576778165871532,
+    "fdvUsd": 527644.993910674,
+    "marketCapUsd": 557545.796,
+    "reserveUsd": 68535.9468,
+    "volumeUsd": {
+      "m5": 496.1136022035,
+      "m15": 5640.2390870431,
+      "m30": 15113.9736593715,
+      "h1": 42832.4105814613,
+      "h6": 313637.313826586,
+      "h24": 3110945.32986065
+    },
+    "priceChangePct": {
+      "m5": -0.253,
+      "m15": -3.78,
+      "m30": -0.287,
+      "h1": -9.576,
+      "h6": 43.128,
+      "h24": 679.236
+    },
+    "transactions": {
+      "m5": {
+        "buys": 5,
+        "sells": 6,
+        "buyers": 5,
+        "sellers": 5,
+        "uniqueTraders": 9
+      },
+      "m15": {
+        "buys": 44,
+        "sells": 62,
+        "buyers": 34,
+        "sellers": 50,
+        "uniqueTraders": 75
+      },
+      "m30": {
+        "buys": 115,
+        "sells": 141,
+        "buyers": 75,
+        "sellers": 108,
+        "uniqueTraders": 158
+      },
+      "h1": {
+        "buys": 379,
+        "sells": 355,
+        "buyers": 223,
+        "sellers": 247,
+        "uniqueTraders": 394
+      },
+      "h6": {
+        "buys": 2499,
+        "sells": 2016,
+        "buyers": 1038,
+        "sellers": 1008,
+        "uniqueTraders": 1558
+      },
+      "h24": {
+        "buys": 36415,
+        "sells": 25515,
+        "buyers": 8593,
+        "sellers": 7207,
+        "uniqueTraders": 10031
+      }
+    },
+    "poolCreatedAt": 1796560004000,
+    "ageHours": 24.17502361111111,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.000543139235,
+    "tokenFdvUsd": 514011.046977294,
+    "tokenMarketCapUsd": 543139.23499152,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 4080706.37626861
+    },
+    "totalSupply": 946370679675386,
+    "holders": null,
+    "score": 69.6,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 61.2,
+        "inputs": {
+          "reserveUsd": 68535.9468
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 21.9,
+        "inputs": {
+          "volLiqRatio": 45.391440187423655
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 96.4,
+        "inputs": {
+          "changeH1": -9.576,
+          "changeH6": 43.128,
+          "changeH24": 679.236,
+          "blended": 92.7008
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 91.4,
+        "inputs": {
+          "avgShortMovePct": 1.4399999999999997
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 72.2,
+        "inputs": {
+          "ageHours": 24.17502361111111
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 96.8,
+        "inputs": {
+          "uniqueTraders24h": 10031,
+          "buyRatio24h": 0.5880025835620862
+        }
+      }
+    },
+    "riskFlags": [
+      "Volume is more than 30x the pool reserve in 24h — extreme churn."
+    ],
+    "rank": 28
+  },
+  {
+    "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+    "symbol": "LAURA",
+    "name": "Forever Laura",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/karm8p7traa7knf20cb2m4hnt98s",
+    "poolAddress": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+    "poolName": "LAURA / SOL",
+    "source": "trending",
+    "priceUsd": 0.003608022183830032,
+    "fdvUsd": 3590991.35755607,
+    "marketCapUsd": null,
+    "reserveUsd": 132859.8751,
+    "volumeUsd": {
+      "m5": 944.6729660398,
+      "m15": 7313.5938605108,
+      "m30": 15550.5551018464,
+      "h1": 30717.1410368302,
+      "h6": 251137.270786568,
+      "h24": 2442125.7124117
+    },
+    "priceChangePct": {
+      "m5": -1.755,
+      "m15": -6.871,
+      "m30": -7.869,
+      "h1": -14.512,
+      "h6": -19.058,
+      "h24": 446.632
+    },
+    "transactions": {
+      "m5": {
+        "buys": 177,
+        "sells": 95,
+        "buyers": 53,
+        "sellers": 20,
+        "uniqueTraders": 62
+      },
+      "m15": {
+        "buys": 1283,
+        "sells": 686,
+        "buyers": 328,
+        "sellers": 136,
+        "uniqueTraders": 388
+      },
+      "m30": {
+        "buys": 2935,
+        "sells": 1555,
+        "buyers": 769,
+        "sellers": 311,
+        "uniqueTraders": 897
+      },
+      "h1": {
+        "buys": 6235,
+        "sells": 3490,
+        "buyers": 1659,
+        "sellers": 646,
+        "uniqueTraders": 1891
+      },
+      "h6": {
+        "buys": 38608,
+        "sells": 21557,
+        "buyers": 6422,
+        "sellers": 3345,
+        "uniqueTraders": 6661
+      },
+      "h24": {
+        "buys": 79918,
+        "sells": 44941,
+        "buyers": 9531,
+        "sellers": 7843,
+        "uniqueTraders": 9565
+      }
+    },
+    "poolCreatedAt": 1796604346000,
+    "ageHours": 11.85780138888889,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.003588894487,
+    "tokenFdvUsd": 3583899.91350902,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 2445370.22812139
+    },
+    "totalSupply": 998608325286575,
+    "holders": null,
+    "score": 69.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 70.8,
+        "inputs": {
+          "reserveUsd": 132859.8751
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 44.1,
+        "inputs": {
+          "volLiqRatio": 18.381213369149854
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 84.9,
+        "inputs": {
+          "changeH1": -14.512,
+          "changeH6": -19.058,
+          "changeH24": 446.632,
+          "blended": 69.7017
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 67,
+        "inputs": {
+          "avgShortMovePct": 5.498333333333334
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 62.3,
+        "inputs": {
+          "ageHours": 11.85780138888889
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 95,
+        "inputs": {
+          "uniqueTraders24h": 9565,
+          "buyRatio24h": 0.6400659944417303
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 29
+  },
+  {
+    "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+    "symbol": "MINT",
+    "name": "Mint Desk",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180564/large/mint-logo-200.png?1796638570",
+    "poolAddress": "A3BXHzvtY6KguMWPDSAtSMckEietRnGPBGYKYdbqt98f",
+    "poolName": "MINT / SOL",
+    "source": "trending",
+    "priceUsd": 0.00014716247650051957,
+    "fdvUsd": 141370.378080742,
+    "marketCapUsd": null,
+    "reserveUsd": 24933.0929,
+    "volumeUsd": {
+      "m5": 3.6934230817,
+      "m15": 166.1547528679,
+      "m30": 1429.1223436207,
+      "h1": 6245.754643633,
+      "h6": 56866.0384998294,
+      "h24": 595634.245351696
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 1.859,
+      "m30": -2.194,
+      "h1": 6.844,
+      "h6": 50.79,
+      "h24": 394.011
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 3,
+        "sells": 8,
+        "buyers": 2,
+        "sellers": 7,
+        "uniqueTraders": 9
+      },
+      "m30": {
+        "buys": 15,
+        "sells": 17,
+        "buyers": 13,
+        "sellers": 16,
+        "uniqueTraders": 27
+      },
+      "h1": {
+        "buys": 64,
+        "sells": 56,
+        "buyers": 35,
+        "sellers": 51,
+        "uniqueTraders": 68
+      },
+      "h6": {
+        "buys": 595,
+        "sells": 474,
+        "buyers": 233,
+        "sellers": 247,
+        "uniqueTraders": 344
+      },
+      "h24": {
+        "buys": 6883,
+        "sells": 4988,
+        "buyers": 1927,
+        "sellers": 1655,
+        "uniqueTraders": 2220
+      }
+    },
+    "poolCreatedAt": 1796554605000,
+    "ageHours": 25.674746111111112,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001402500996,
+    "tokenFdvUsd": 134730.062142013,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 606476.166615203
+    },
+    "totalSupply": 960641472221636,
+    "holders": null,
+    "score": 68.8,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 46.6,
+        "inputs": {
+          "reserveUsd": 24933.0929
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 36.8,
+        "inputs": {
+          "volLiqRatio": 23.88930437714352
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 99.7,
+        "inputs": {
+          "changeH1": 6.844,
+          "changeH6": 50.79,
+          "changeH24": 394.011,
+          "blended": 99.4875
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 91.9,
+        "inputs": {
+          "avgShortMovePct": 1.351
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 73,
+        "inputs": {
+          "ageHours": 25.674746111111112
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 88,
+        "inputs": {
+          "uniqueTraders24h": 2220,
+          "buyRatio24h": 0.5798163591946761
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 30
+  },
+  {
+    "mint": "FugyvQb7hrg71eL8iWu6cpZvg9HyJBXN761dzxNFpump",
+    "symbol": "LAURA",
+    "name": "Laura Sats",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/t3piuqct3thd19i90erd94eqpc4f",
+    "poolAddress": "98rpgVZgSevcqn312CnpebNnQtMJohtqJwHTe7FaGV6d",
+    "poolName": "LAURA / WBTC",
+    "source": "trending",
+    "priceUsd": 0.00012629227274875467,
+    "fdvUsd": 126292.2727,
+    "marketCapUsd": null,
+    "reserveUsd": 27421.598,
+    "volumeUsd": {
+      "m5": 204.7530407712,
+      "m15": 1479.3585010099,
+      "m30": 2767.1109385652,
+      "h1": 6614.064840622,
+      "h6": 61692.5664048181,
+      "h24": 615666.379369822
+    },
+    "priceChangePct": {
+      "m5": 2.182,
+      "m15": -2.226,
+      "m30": -3.745,
+      "h1": 15.945,
+      "h6": -35.521,
+      "h24": 665.402
+    },
+    "transactions": {
+      "m5": {
+        "buys": 6,
+        "sells": 1,
+        "buyers": 6,
+        "sellers": 1,
+        "uniqueTraders": 7
+      },
+      "m15": {
+        "buys": 16,
+        "sells": 19,
+        "buyers": 15,
+        "sellers": 14,
+        "uniqueTraders": 28
+      },
+      "m30": {
+        "buys": 40,
+        "sells": 36,
+        "buyers": 31,
+        "sellers": 28,
+        "uniqueTraders": 54
+      },
+      "h1": {
+        "buys": 94,
+        "sells": 73,
+        "buyers": 69,
+        "sellers": 50,
+        "uniqueTraders": 105
+      },
+      "h6": {
+        "buys": 770,
+        "sells": 439,
+        "buyers": 287,
+        "sellers": 229,
+        "uniqueTraders": 399
+      },
+      "h24": {
+        "buys": 6384,
+        "sells": 4165,
+        "buyers": 1753,
+        "sellers": 1429,
+        "uniqueTraders": 1980
+      }
+    },
+    "poolCreatedAt": 1793987347000,
+    "ageHours": 738.8019683333333,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001262922727,
+    "tokenFdvUsd": 126292.272748755,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 691151.008287278
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 68,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 47.9,
+        "inputs": {
+          "reserveUsd": 27421.598
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 38.5,
+        "inputs": {
+          "volLiqRatio": 22.45187823735954
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 85.8,
+        "inputs": {
+          "changeH1": 15.945,
+          "changeH6": -35.521,
+          "changeH24": 665.402,
+          "blended": 71.5539
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 83.7,
+        "inputs": {
+          "avgShortMovePct": 2.7176666666666662
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 738.8019683333333
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 85.8,
+        "inputs": {
+          "uniqueTraders24h": 1980,
+          "buyRatio24h": 0.6051758460517584
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 31
+  },
+  {
+    "mint": "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump",
+    "symbol": "duh",
+    "name": "duh",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180441/large/ck7o5zakh1utu92b3gtkakf0qcvs.?1795669130",
+    "poolAddress": "3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6",
+    "poolName": "duh / SOL",
+    "source": "trending",
+    "priceUsd": 0.00016611845511633225,
+    "fdvUsd": 160863.512505275,
+    "marketCapUsd": 160863.512505275,
+    "reserveUsd": 33560.2305,
+    "volumeUsd": {
+      "m5": 581.9588683679,
+      "m15": 2381.2134056141,
+      "m30": 2889.7811502327,
+      "h1": 4616.5434055331,
+      "h6": 199022.072062515,
+      "h24": 286612.73071552
+    },
+    "priceChangePct": {
+      "m5": -4.309,
+      "m15": -2.796,
+      "m30": -3.293,
+      "h1": -0.141,
+      "h6": -22.823,
+      "h24": 40.488
+    },
+    "transactions": {
+      "m5": {
+        "buys": 6,
+        "sells": 9,
+        "buyers": 6,
+        "sellers": 7,
+        "uniqueTraders": 10
+      },
+      "m15": {
+        "buys": 24,
+        "sells": 21,
+        "buyers": 21,
+        "sellers": 19,
+        "uniqueTraders": 32
+      },
+      "m30": {
+        "buys": 33,
+        "sells": 35,
+        "buyers": 28,
+        "sellers": 27,
+        "uniqueTraders": 45
+      },
+      "h1": {
+        "buys": 72,
+        "sells": 67,
+        "buyers": 57,
+        "sellers": 52,
+        "uniqueTraders": 91
+      },
+      "h6": {
+        "buys": 3217,
+        "sells": 2421,
+        "buyers": 1060,
+        "sellers": 902,
+        "uniqueTraders": 1220
+      },
+      "h24": {
+        "buys": 4314,
+        "sells": 3291,
+        "buyers": 1384,
+        "sellers": 1166,
+        "uniqueTraders": 1526
+      }
+    },
+    "poolCreatedAt": 1794334818000,
+    "ageHours": 642.2822461111111,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001661184551,
+    "tokenFdvUsd": 161097.320613265,
+    "tokenMarketCapUsd": 161097.320613265,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 334142.093065842
+    },
+    "totalSupply": 969773770773688,
+    "holders": null,
+    "score": 67.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 50.9,
+        "inputs": {
+          "reserveUsd": 33560.2305
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 67.4,
+        "inputs": {
+          "volLiqRatio": 8.54024917127789
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 54.1,
+        "inputs": {
+          "changeH1": -0.141,
+          "changeH6": -22.823,
+          "changeH24": 40.488,
+          "blended": 8.1719
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 79.2,
+        "inputs": {
+          "avgShortMovePct": 3.4659999999999997
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 642.2822461111111
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 84.2,
+        "inputs": {
+          "uniqueTraders24h": 1526,
+          "buyRatio24h": 0.567258382642998
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 32
+  },
+  {
+    "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+    "symbol": "BITCOINER",
+    "name": "Bitcoiner",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/f4s0oiekg80ls2uhmrkawldxsp1e",
+    "poolAddress": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+    "poolName": "BITCOINER / WBTC",
+    "source": "trending",
+    "priceUsd": 0.00020743544779541848,
+    "fdvUsd": 205838.849893373,
+    "marketCapUsd": null,
+    "reserveUsd": 41247.1258,
+    "volumeUsd": {
+      "m5": 235.3487704352,
+      "m15": 4558.6892013755,
+      "m30": 7217.224977932,
+      "h1": 20706.9042757474,
+      "h6": 183587.27562084,
+      "h24": 3748427.77954475
+    },
+    "priceChangePct": {
+      "m5": 2.665,
+      "m15": 2.001,
+      "m30": 0.842,
+      "h1": -3.883,
+      "h6": -11.49,
+      "h24": 370.144
+    },
+    "transactions": {
+      "m5": {
+        "buys": 6,
+        "sells": 4,
+        "buyers": 6,
+        "sellers": 4,
+        "uniqueTraders": 10
+      },
+      "m15": {
+        "buys": 66,
+        "sells": 50,
+        "buyers": 47,
+        "sellers": 38,
+        "uniqueTraders": 80
+      },
+      "m30": {
+        "buys": 125,
+        "sells": 90,
+        "buyers": 76,
+        "sellers": 69,
+        "uniqueTraders": 133
+      },
+      "h1": {
+        "buys": 314,
+        "sells": 220,
+        "buyers": 160,
+        "sellers": 173,
+        "uniqueTraders": 289
+      },
+      "h6": {
+        "buys": 2482,
+        "sells": 1579,
+        "buyers": 902,
+        "sellers": 915,
+        "uniqueTraders": 1411
+      },
+      "h24": {
+        "buys": 46762,
+        "sells": 32899,
+        "buyers": 9250,
+        "sellers": 7511,
+        "uniqueTraders": 10255
+      }
+    },
+    "poolCreatedAt": 1796605425000,
+    "ageHours": 11.558079166666667,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0002098276871,
+    "tokenFdvUsd": 208533.077032657,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 4670473.678032
+    },
+    "totalSupply": 993830127658939,
+    "holders": null,
+    "score": 62.4,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 53.8,
+        "inputs": {
+          "reserveUsd": 41247.1258
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 11.1,
+        "inputs": {
+          "volLiqRatio": 90.87730858436565
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 87.5,
+        "inputs": {
+          "changeH1": -3.883,
+          "changeH6": -11.49,
+          "changeH24": 370.144,
+          "blended": 75.00775
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 89,
+        "inputs": {
+          "avgShortMovePct": 1.836
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 62,
+        "inputs": {
+          "ageHours": 11.558079166666667
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 96.9,
+        "inputs": {
+          "uniqueTraders24h": 10255,
+          "buyRatio24h": 0.5870124653218012
+        }
+      }
+    },
+    "riskFlags": [
+      "Volume is more than 30x the pool reserve in 24h — extreme churn."
+    ],
+    "rank": 33
+  },
+  {
+    "mint": "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump",
+    "symbol": "CALLOOOR",
+    "name": "The Callooor",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102175544/large/zt0kqfdwhbc81e319ymsvgc09we9.?1786696374",
+    "poolAddress": "GoqQzeAvbNJgNskyxZi15GfR26xGce6dCSjXZxKYqJsJ",
+    "poolName": "CALLOOOR / SOL",
+    "source": "trending",
+    "priceUsd": 0.00012024129080199794,
+    "fdvUsd": 117933.519751677,
+    "marketCapUsd": 117933.519751677,
+    "reserveUsd": 35077.2558,
+    "volumeUsd": {
+      "m5": 2587.2823136555,
+      "m15": 22985.7815080109,
+      "m30": 24558.9678057788,
+      "h1": 29431.1051890525,
+      "h6": 127591.642657153,
+      "h24": 172668.545147238
+    },
+    "priceChangePct": {
+      "m5": 0.551,
+      "m15": -25.207,
+      "m30": -31.067,
+      "h1": -33.264,
+      "h6": 29.95,
+      "h24": 111.24
+    },
+    "transactions": {
+      "m5": {
+        "buys": 24,
+        "sells": 26,
+        "buyers": 12,
+        "sellers": 24,
+        "uniqueTraders": 35
+      },
+      "m15": {
+        "buys": 244,
+        "sells": 255,
+        "buyers": 150,
+        "sellers": 98,
+        "uniqueTraders": 187
+      },
+      "m30": {
+        "buys": 263,
+        "sells": 275,
+        "buyers": 160,
+        "sellers": 108,
+        "uniqueTraders": 202
+      },
+      "h1": {
+        "buys": 322,
+        "sells": 336,
+        "buyers": 180,
+        "sellers": 150,
+        "uniqueTraders": 252
+      },
+      "h6": {
+        "buys": 1402,
+        "sells": 1290,
+        "buyers": 622,
+        "sellers": 505,
+        "uniqueTraders": 709
+      },
+      "h24": {
+        "buys": 2155,
+        "sells": 1999,
+        "buyers": 839,
+        "sellers": 754,
+        "uniqueTraders": 968
+      }
+    },
+    "poolCreatedAt": 1786563021000,
+    "ageHours": 2801.114746111111,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001241441876,
+    "tokenFdvUsd": 121054.485742319,
+    "tokenMarketCapUsd": 121054.485742319,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 162819.190986495
+    },
+    "totalSupply": 975111989126771,
+    "holders": null,
+    "score": 62.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 51.5,
+        "inputs": {
+          "reserveUsd": 35077.2558
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 83.2,
+        "inputs": {
+          "volLiqRatio": 4.922521480350182
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 73.3,
+        "inputs": {
+          "changeH1": -33.264,
+          "changeH6": 29.95,
+          "changeH24": 111.24,
+          "blended": 46.6625
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 18.941666666666666
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 2801.114746111111
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 80.8,
+        "inputs": {
+          "uniqueTraders24h": 968,
+          "buyRatio24h": 0.5187770823302841
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 34
+  },
+  {
+    "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+    "symbol": "Jesus",
+    "name": "So Did Jesus",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/w18jhnpw3km16e9682j4b7e0myuv",
+    "poolAddress": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+    "poolName": "Jesus / SOL",
+    "source": "trending",
+    "priceUsd": 0.00010537428121979151,
+    "fdvUsd": 105374.2812,
+    "marketCapUsd": null,
+    "reserveUsd": 26662.5959,
+    "volumeUsd": {
+      "m5": 69.1697666389,
+      "m15": 1434.693335969,
+      "m30": 3126.5412175316,
+      "h1": 4013.8256873763,
+      "h6": 54167.7413861232,
+      "h24": 307035.376951016
+    },
+    "priceChangePct": {
+      "m5": 0.411,
+      "m15": 1.109,
+      "m30": -4.227,
+      "h1": -4.863,
+      "h6": -6.67,
+      "h24": -52.289
+    },
+    "transactions": {
+      "m5": {
+        "buys": 2,
+        "sells": 1,
+        "buyers": 2,
+        "sellers": 1,
+        "uniqueTraders": 3
+      },
+      "m15": {
+        "buys": 19,
+        "sells": 10,
+        "buyers": 13,
+        "sellers": 10,
+        "uniqueTraders": 22
+      },
+      "m30": {
+        "buys": 46,
+        "sells": 41,
+        "buyers": 32,
+        "sellers": 37,
+        "uniqueTraders": 64
+      },
+      "h1": {
+        "buys": 76,
+        "sells": 57,
+        "buyers": 48,
+        "sellers": 48,
+        "uniqueTraders": 84
+      },
+      "h6": {
+        "buys": 734,
+        "sells": 536,
+        "buyers": 370,
+        "sellers": 321,
+        "uniqueTraders": 535
+      },
+      "h24": {
+        "buys": 4256,
+        "sells": 3524,
+        "buyers": 1302,
+        "sellers": 1499,
+        "uniqueTraders": 1949
+      }
+    },
+    "poolCreatedAt": 1796362358000,
+    "ageHours": 79.07669027777777,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001053742812,
+    "tokenFdvUsd": 105374.281219792,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 341759.126605245
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 62,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 47.5,
+        "inputs": {
+          "reserveUsd": 26662.5959
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 58.1,
+        "inputs": {
+          "volLiqRatio": 11.515584532825478
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 37.8,
+        "inputs": {
+          "changeH1": -4.863,
+          "changeH6": -6.67,
+          "changeH24": -52.289,
+          "blended": -24.465850000000003
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 88.5,
+        "inputs": {
+          "avgShortMovePct": 1.9156666666666666
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 89.1,
+        "inputs": {
+          "ageHours": 79.07669027777777
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 87.7,
+        "inputs": {
+          "uniqueTraders24h": 1949,
+          "buyRatio24h": 0.5470437017994859
+        }
+      }
+    },
+    "riskFlags": [
+      "Price is down 52.3% in 24h."
+    ],
+    "rank": 35
+  },
+  {
+    "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+    "symbol": "QBTC",
+    "name": "QUANTUM SAFE BITCOIN",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/uw5t6pvwr1xi0l9xmvq88aoyu0ty",
+    "poolAddress": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+    "poolName": "QBTC / SOL",
+    "source": "trending",
+    "priceUsd": 0.00016329803135591345,
+    "fdvUsd": 164615.880717462,
+    "marketCapUsd": null,
+    "reserveUsd": 26545.5606,
+    "volumeUsd": {
+      "m5": 298.6042767874,
+      "m15": 3707.6603562496,
+      "m30": 8432.3262328927,
+      "h1": 16605.7576997754,
+      "h6": 69411.4008216892,
+      "h24": 353561.341995533
+    },
+    "priceChangePct": {
+      "m5": 3.784,
+      "m15": 13.05,
+      "m30": 1.831,
+      "h1": -3.068,
+      "h6": 7.397,
+      "h24": 56.277
+    },
+    "transactions": {
+      "m5": {
+        "buys": 12,
+        "sells": 0,
+        "buyers": 11,
+        "sellers": 0,
+        "uniqueTraders": 11
+      },
+      "m15": {
+        "buys": 54,
+        "sells": 18,
+        "buyers": 42,
+        "sellers": 14,
+        "uniqueTraders": 54
+      },
+      "m30": {
+        "buys": 113,
+        "sells": 67,
+        "buyers": 88,
+        "sellers": 54,
+        "uniqueTraders": 131
+      },
+      "h1": {
+        "buys": 277,
+        "sells": 133,
+        "buyers": 188,
+        "sellers": 93,
+        "uniqueTraders": 254
+      },
+      "h6": {
+        "buys": 1266,
+        "sells": 535,
+        "buyers": 726,
+        "sellers": 314,
+        "uniqueTraders": 859
+      },
+      "h24": {
+        "buys": 5945,
+        "sells": 2833,
+        "buyers": 2326,
+        "sellers": 1168,
+        "uniqueTraders": 2509
+      }
+    },
+    "poolCreatedAt": 1796575662000,
+    "ageHours": 19.825579166666667,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001593461557,
+    "tokenFdvUsd": 157214.89290741,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 360233.761226162
+    },
+    "totalSupply": 986624950147353,
+    "holders": null,
+    "score": 60,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 47.5,
+        "inputs": {
+          "reserveUsd": 26545.5606
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 53.7,
+        "inputs": {
+          "volLiqRatio": 13.319038438221304
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 62.2,
+        "inputs": {
+          "changeH1": -3.068,
+          "changeH6": 7.397,
+          "changeH24": 56.277,
+          "blended": 24.332750000000004
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 62.7,
+        "inputs": {
+          "avgShortMovePct": 6.221666666666667
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 69.4,
+        "inputs": {
+          "ageHours": 19.825579166666667
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 85.9,
+        "inputs": {
+          "uniqueTraders24h": 2509,
+          "buyRatio24h": 0.677261335156072
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 36
+  },
+  {
+    "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+    "symbol": "HKR",
+    "name": "HOKORI",
+    "decimals": 6,
+    "imageUrl": "https://coin-images.coingecko.com/coins/images/102180555/large/ne2omktjxq0jrssm3iisfr3efdtg.?1796545058",
+    "poolAddress": "5paZAEGK9gM9PzhCkXMrc8oEXAvj3HgpoCL9o46R6hDT",
+    "poolName": "HKR / SOL",
+    "source": "trending",
+    "priceUsd": 0.00009916785139145484,
+    "fdvUsd": 77459.7082708699,
+    "marketCapUsd": 77459.7082708699,
+    "reserveUsd": 20880.5682,
+    "volumeUsd": {
+      "m5": 30.6982251357,
+      "m15": 368.8305862495,
+      "m30": 1053.3897837617,
+      "h1": 2764.7605843105,
+      "h6": 35667.0375960108,
+      "h24": 299608.220596135
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 6.556,
+      "m30": 7.174,
+      "h1": -2.025,
+      "h6": 5.912,
+      "h24": -44.27
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 4,
+        "sells": 0,
+        "buyers": 4,
+        "sellers": 0,
+        "uniqueTraders": 4
+      },
+      "m30": {
+        "buys": 13,
+        "sells": 6,
+        "buyers": 12,
+        "sellers": 6,
+        "uniqueTraders": 18
+      },
+      "h1": {
+        "buys": 29,
+        "sells": 20,
+        "buyers": 27,
+        "sellers": 18,
+        "uniqueTraders": 38
+      },
+      "h6": {
+        "buys": 365,
+        "sells": 318,
+        "buyers": 149,
+        "sellers": 141,
+        "uniqueTraders": 221
+      },
+      "h24": {
+        "buys": 3203,
+        "sells": 2831,
+        "buyers": 862,
+        "sellers": 833,
+        "uniqueTraders": 1032
+      }
+    },
+    "poolCreatedAt": 1793991327000,
+    "ageHours": 737.6964127777778,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.00009916785139,
+    "tokenFdvUsd": 77459.7082720063,
+    "tokenMarketCapUsd": 77459.7082720063,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 300536.922673904
+    },
+    "totalSupply": 781096970289717,
+    "holders": null,
+    "score": 58.7,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 44,
+        "inputs": {
+          "reserveUsd": 20880.5682
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 51.4,
+        "inputs": {
+          "volLiqRatio": 14.348662245509917
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 41.9,
+        "inputs": {
+          "changeH1": -2.025,
+          "changeH6": 5.912,
+          "changeH24": -44.27,
+          "blended": -16.14505
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 72.5,
+        "inputs": {
+          "avgShortMovePct": 4.576666666666667
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 737.6964127777778
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 81.1,
+        "inputs": {
+          "uniqueTraders24h": 1032,
+          "buyRatio24h": 0.5308253231687107
+        }
+      }
+    },
+    "riskFlags": [],
+    "rank": 37
+  },
+  {
+    "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+    "symbol": "BRUH",
+    "name": "The Bruhvengers",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/s36v9lzsex3g26yss2w2exivud3q",
+    "poolAddress": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+    "poolName": "BRUH / SOL",
+    "source": "trending",
+    "priceUsd": 0.0001069645008064762,
+    "fdvUsd": 104064.610397675,
+    "marketCapUsd": null,
+    "reserveUsd": 25905.6003,
+    "volumeUsd": {
+      "m5": 15.5058958519,
+      "m15": 361.6919978112,
+      "m30": 855.6951517352,
+      "h1": 2335.1063573334,
+      "h6": 141339.977901117,
+      "h24": 456008.302409763
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": -0.135,
+      "m30": -3.19,
+      "h1": 2.783,
+      "h6": -51.451,
+      "h24": -88.12
+    },
+    "transactions": {
+      "m5": {
+        "buys": 0,
+        "sells": 1,
+        "buyers": 0,
+        "sellers": 1,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 5,
+        "sells": 10,
+        "buyers": 5,
+        "sellers": 10,
+        "uniqueTraders": 14
+      },
+      "m30": {
+        "buys": 12,
+        "sells": 28,
+        "buyers": 12,
+        "sellers": 24,
+        "uniqueTraders": 31
+      },
+      "h1": {
+        "buys": 32,
+        "sells": 71,
+        "buyers": 30,
+        "sellers": 63,
+        "uniqueTraders": 79
+      },
+      "h6": {
+        "buys": 649,
+        "sells": 6995,
+        "buyers": 359,
+        "sellers": 6836,
+        "uniqueTraders": 7016
+      },
+      "h24": {
+        "buys": 2401,
+        "sells": 20723,
+        "buyers": 1374,
+        "sellers": 20080,
+        "uniqueTraders": 20401
+      }
+    },
+    "poolCreatedAt": 1794025843000,
+    "ageHours": 728.108635,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.0001069645008,
+    "tokenFdvUsd": 105903.34903932,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 456042.053849941
+    },
+    "totalSupply": 990079402426456,
+    "holders": null,
+    "score": 58.2,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 47.1,
+        "inputs": {
+          "reserveUsd": 25905.6003
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 45.3,
+        "inputs": {
+          "volLiqRatio": 17.602691971193696
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 23.7,
+        "inputs": {
+          "changeH1": 2.783,
+          "changeH6": -51.451,
+          "changeH24": -88.12,
+          "blended": -52.560100000000006
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 93.4,
+        "inputs": {
+          "avgShortMovePct": 1.1083333333333334
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 100,
+        "inputs": {
+          "ageHours": 728.108635
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 85.7,
+        "inputs": {
+          "uniqueTraders24h": 20401,
+          "buyRatio24h": 0.10383151703857464
+        }
+      }
+    },
+    "riskFlags": [
+      "Sells outnumber buys by more than 2:1 over 24h.",
+      "Price is down 88.1% in 24h."
+    ],
+    "rank": 38
+  },
+  {
+    "mint": "Ai7BcXwCKwXzFXwRoUnbSpnhjCKHt9b1oBsknctCEMrx",
+    "symbol": "FMUSK",
+    "name": "Flap Elon Musk Index",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/5n42zgw4ql19vo0gl8g9u3dgivxa",
+    "poolAddress": "BfGnw9XLexkC7DMKHZihLqwEwVgdjspvsr2fLiS7zRe2",
+    "poolName": "FMUSK / SOL",
+    "source": "new",
+    "priceUsd": 0.004364931959652969,
+    "fdvUsd": 4349079.03834908,
+    "marketCapUsd": null,
+    "reserveUsd": 23580.2027,
+    "volumeUsd": {
+      "m5": 12084.1022435906,
+      "m15": 12084.1022435906,
+      "m30": 12084.1022435906,
+      "h1": 12084.1022435906,
+      "h6": 12084.1022435906,
+      "h24": 12084.1022435906
+    },
+    "priceChangePct": {
+      "m5": 2.704,
+      "m15": 2.704,
+      "m30": 2.704,
+      "h1": 2.704,
+      "h6": 2.704,
+      "h24": 2.704
+    },
+    "transactions": {
+      "m5": {
+        "buys": 75,
+        "sells": 5,
+        "buyers": 75,
+        "sellers": 5,
+        "uniqueTraders": 75
+      },
+      "m15": {
+        "buys": 75,
+        "sells": 5,
+        "buyers": 75,
+        "sellers": 5,
+        "uniqueTraders": 75
+      },
+      "m30": {
+        "buys": 75,
+        "sells": 5,
+        "buyers": 75,
+        "sellers": 5,
+        "uniqueTraders": 75
+      },
+      "h1": {
+        "buys": 75,
+        "sells": 5,
+        "buyers": 75,
+        "sellers": 5,
+        "uniqueTraders": 75
+      },
+      "h6": {
+        "buys": 75,
+        "sells": 5,
+        "buyers": 75,
+        "sellers": 5,
+        "uniqueTraders": 75
+      },
+      "h24": {
+        "buys": 75,
+        "sells": 5,
+        "buyers": 75,
+        "sellers": 5,
+        "uniqueTraders": 75
+      }
+    },
+    "poolCreatedAt": 1796646980000,
+    "ageHours": 0.015024166666666667,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.004406804024,
+    "tokenFdvUsd": 4406804.02861153,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000001000000,
+    "holders": null,
+    "score": 57.7,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 45.8,
+        "inputs": {
+          "reserveUsd": 23580.2027
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 86,
+        "inputs": {
+          "volLiqRatio": 0.5124681241010112
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 51.4,
+        "inputs": {
+          "changeH1": 2.704,
+          "changeH6": 2.704,
+          "changeH24": 2.704,
+          "blended": 2.704
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 83.8,
+        "inputs": {
+          "avgShortMovePct": 2.704
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.015024166666666667
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 36.9,
+        "inputs": {
+          "uniqueTraders24h": 75,
+          "buyRatio24h": 0.9375
+        }
+      }
+    },
+    "riskFlags": [
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 39
+  },
+  {
+    "mint": "FwpwxeyDSXGPHbASXbMoWSu4cdgi77T65asnBt6CmyXQ",
+    "symbol": "GEET",
+    "name": "GenZEconomicallyExploitedTraders",
+    "decimals": 6,
+    "imageUrl": null,
+    "poolAddress": "3uWEMbaYQtzwYv28f7mfdED1pbD81V4fW1CYVAtwdQUf",
+    "poolName": "GEET / SOL",
+    "source": "new",
+    "priceUsd": 0.000055546123732733105,
+    "fdvUsd": 54356.2175,
+    "marketCapUsd": null,
+    "reserveUsd": 15423.1636,
+    "volumeUsd": {
+      "m5": 15033.5233930948,
+      "m15": 15033.5233930948,
+      "m30": 15033.5233930948,
+      "h1": 15033.5233930948,
+      "h6": 15033.5233930948,
+      "h24": 15033.5233930948
+    },
+    "priceChangePct": {
+      "m5": 82.879,
+      "m15": 82.879,
+      "m30": 82.879,
+      "h1": 82.879,
+      "h6": 82.879,
+      "h24": 82.879
+    },
+    "transactions": {
+      "m5": {
+        "buys": 108,
+        "sells": 57,
+        "buyers": 91,
+        "sellers": 44,
+        "uniqueTraders": 94
+      },
+      "m15": {
+        "buys": 108,
+        "sells": 57,
+        "buyers": 91,
+        "sellers": 44,
+        "uniqueTraders": 94
+      },
+      "m30": {
+        "buys": 108,
+        "sells": 57,
+        "buyers": 91,
+        "sellers": 44,
+        "uniqueTraders": 94
+      },
+      "h1": {
+        "buys": 108,
+        "sells": 57,
+        "buyers": 91,
+        "sellers": 44,
+        "uniqueTraders": 94
+      },
+      "h6": {
+        "buys": 108,
+        "sells": 57,
+        "buyers": 91,
+        "sellers": 44,
+        "uniqueTraders": 94
+      },
+      "h24": {
+        "buys": 108,
+        "sells": 57,
+        "buyers": 91,
+        "sellers": 44,
+        "uniqueTraders": 94
+      }
+    },
+    "poolCreatedAt": 1796646977000,
+    "ageHours": 0.0158575,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.00006884422359,
+    "tokenFdvUsd": 68844.2235871442,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 55.2,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 39.6,
+        "inputs": {
+          "reserveUsd": 15423.1636
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 97.6,
+        "inputs": {
+          "volLiqRatio": 0.9747366871667497
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 91.4,
+        "inputs": {
+          "changeH1": 82.879,
+          "changeH6": 82.879,
+          "changeH24": 82.879,
+          "blended": 82.879
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 82.879
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.0158575
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 49.7,
+        "inputs": {
+          "uniqueTraders24h": 94,
+          "buyRatio24h": 0.6545454545454545
+        }
+      }
+    },
+    "riskFlags": [
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 40
+  },
+  {
+    "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+    "symbol": "FEPE",
+    "name": "Pump Quantum Fepe",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/v6rmcc8l4q21wufc4ewgrvyzbg0m",
+    "poolAddress": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+    "poolName": "FEPE / SOL",
+    "source": "trending",
+    "priceUsd": 0.000017110629994160938,
+    "fdvUsd": 17110.62999,
+    "marketCapUsd": null,
+    "reserveUsd": 7959.9389,
+    "volumeUsd": {
+      "m5": 11.0426639162,
+      "m15": 74.2055926181,
+      "m30": 145.9263292321,
+      "h1": 594.3038953488,
+      "h6": 3755.4036405487,
+      "h24": 107084.150760496
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 2.986,
+      "m30": 5.301,
+      "h1": -8.339,
+      "h6": -34.286,
+      "h24": -91.728
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 4,
+        "sells": 0,
+        "buyers": 3,
+        "sellers": 0,
+        "uniqueTraders": 3
+      },
+      "m30": {
+        "buys": 9,
+        "sells": 4,
+        "buyers": 8,
+        "sellers": 4,
+        "uniqueTraders": 12
+      },
+      "h1": {
+        "buys": 15,
+        "sells": 28,
+        "buyers": 11,
+        "sellers": 17,
+        "uniqueTraders": 27
+      },
+      "h6": {
+        "buys": 82,
+        "sells": 109,
+        "buyers": 52,
+        "sellers": 80,
+        "uniqueTraders": 115
+      },
+      "h24": {
+        "buys": 1702,
+        "sells": 1536,
+        "buyers": 738,
+        "sellers": 844,
+        "uniqueTraders": 1085
+      }
+    },
+    "poolCreatedAt": 1796404655000,
+    "ageHours": 67.32752388888889,
+    "sources": [
+      "trending"
+    ],
+    "tokenPriceUsd": 0.00001711062999,
+    "tokenFdvUsd": 17110.6299941609,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": 107084.150760496
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 52.5,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 30,
+        "inputs": {
+          "reserveUsd": 7959.9389
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 53.4,
+        "inputs": {
+          "volLiqRatio": 13.452886021586925
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 24.6,
+        "inputs": {
+          "changeH1": -8.339,
+          "changeH6": -34.286,
+          "changeH24": -91.728,
+          "blended": -50.77605
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 83.4,
+        "inputs": {
+          "avgShortMovePct": 2.7623333333333338
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 86.8,
+        "inputs": {
+          "ageHours": 67.32752388888889
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 81.9,
+        "inputs": {
+          "uniqueTraders24h": 1085,
+          "buyRatio24h": 0.525633106856084
+        }
+      }
+    },
+    "riskFlags": [
+      "Price is down 91.7% in 24h."
+    ],
+    "rank": 41
+  },
+  {
+    "mint": "95qf2J8HmaEeT7V1zDD2SUZ3SV9mtVrfb8vptJFEWra1",
+    "symbol": "Pistacio",
+    "name": "Pistacio",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/1snz9f11t4k8ca0tlcw1ktvdaqdy",
+    "poolAddress": "99nvTZi431jpiu2ZdBun81R5184wv1wShFU83regQPeL",
+    "poolName": "Pistacio / SOL",
+    "source": "new",
+    "priceUsd": 0.00006566731530648643,
+    "fdvUsd": 83462.75875,
+    "marketCapUsd": null,
+    "reserveUsd": 14891.8872,
+    "volumeUsd": {
+      "m5": 10980.0557549487,
+      "m15": 10980.0557549487,
+      "m30": 10980.0557549487,
+      "h1": 10980.0557549487,
+      "h6": 10980.0557549487,
+      "h24": 10980.0557549487
+    },
+    "priceChangePct": {
+      "m5": 12.129,
+      "m15": 12.129,
+      "m30": 12.129,
+      "h1": 12.129,
+      "h6": 12.129,
+      "h24": 12.129
+    },
+    "transactions": {
+      "m5": {
+        "buys": 111,
+        "sells": 46,
+        "buyers": 99,
+        "sellers": 40,
+        "uniqueTraders": 106
+      },
+      "m15": {
+        "buys": 111,
+        "sells": 46,
+        "buyers": 99,
+        "sellers": 40,
+        "uniqueTraders": 106
+      },
+      "m30": {
+        "buys": 111,
+        "sells": 46,
+        "buyers": 99,
+        "sellers": 40,
+        "uniqueTraders": 106
+      },
+      "h1": {
+        "buys": 111,
+        "sells": 46,
+        "buyers": 99,
+        "sellers": 40,
+        "uniqueTraders": 106
+      },
+      "h6": {
+        "buys": 111,
+        "sells": 46,
+        "buyers": 99,
+        "sellers": 40,
+        "uniqueTraders": 106
+      },
+      "h24": {
+        "buys": 111,
+        "sells": 46,
+        "buyers": 99,
+        "sellers": 40,
+        "uniqueTraders": 106
+      }
+    },
+    "poolCreatedAt": 1796646993000,
+    "ageHours": 0.011413055555555555,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.00006351042531,
+    "tokenFdvUsd": 63510.4253100172,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 51.2,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 39.1,
+        "inputs": {
+          "reserveUsd": 14891.8872
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 93.6,
+        "inputs": {
+          "volLiqRatio": 0.7373179508738624
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 56.1,
+        "inputs": {
+          "changeH1": 12.129,
+          "changeH6": 12.129,
+          "changeH24": 12.129,
+          "blended": 12.129000000000001
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 27.2,
+        "inputs": {
+          "avgShortMovePct": 12.129
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.011413055555555555
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 49.1,
+        "inputs": {
+          "uniqueTraders24h": 106,
+          "buyRatio24h": 0.7070063694267515
+        }
+      }
+    },
+    "riskFlags": [
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 42
+  },
+  {
+    "mint": "HA6FTpDL7pxxFRDVUsHh3n5Q2qEN5avEr9RLP6qivDJL",
+    "symbol": "Celebrity",
+    "name": "CelebrityGPT",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/h9kl2wzfx67d4y4nw56ei4up4uty",
+    "poolAddress": "BwekEAB3WqjAwJdkTrK3kYHwj6Un8qPgVkiPnZqGPwgX",
+    "poolName": "Celebrity / WBTC",
+    "source": "new",
+    "priceUsd": 0.000005708592645644975,
+    "fdvUsd": 5314.518677,
+    "marketCapUsd": null,
+    "reserveUsd": 3181.9871,
+    "volumeUsd": {
+      "m5": 2644.5277428945,
+      "m15": 2644.5277428945,
+      "m30": 2644.5277428945,
+      "h1": 2644.5277428945,
+      "h6": 2644.5277428945,
+      "h24": 2644.5277428945
+    },
+    "priceChangePct": {
+      "m5": 72.913,
+      "m15": 72.913,
+      "m30": 72.913,
+      "h1": 72.913,
+      "h6": 72.913,
+      "h24": 72.913
+    },
+    "transactions": {
+      "m5": {
+        "buys": 39,
+        "sells": 25,
+        "buyers": 30,
+        "sellers": 11,
+        "uniqueTraders": 31
+      },
+      "m15": {
+        "buys": 39,
+        "sells": 25,
+        "buyers": 30,
+        "sellers": 11,
+        "uniqueTraders": 31
+      },
+      "m30": {
+        "buys": 39,
+        "sells": 25,
+        "buyers": 30,
+        "sellers": 11,
+        "uniqueTraders": 31
+      },
+      "h1": {
+        "buys": 39,
+        "sells": 25,
+        "buyers": 30,
+        "sellers": 11,
+        "uniqueTraders": 31
+      },
+      "h6": {
+        "buys": 39,
+        "sells": 25,
+        "buyers": 30,
+        "sellers": 11,
+        "uniqueTraders": 31
+      },
+      "h24": {
+        "buys": 39,
+        "sells": 25,
+        "buyers": 30,
+        "sellers": 11,
+        "uniqueTraders": 31
+      }
+    },
+    "poolCreatedAt": 1796646995000,
+    "ageHours": 0.0108575,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000006271374821,
+    "tokenFdvUsd": 6271.3748212935,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 47,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 16.8,
+        "inputs": {
+          "reserveUsd": 3181.9871
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 95.6,
+        "inputs": {
+          "volLiqRatio": 0.8310931690749156
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 86.5,
+        "inputs": {
+          "changeH1": 72.913,
+          "changeH6": 72.913,
+          "changeH24": 72.913,
+          "blended": 72.913
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 72.913
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.0108575
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 38.8,
+        "inputs": {
+          "uniqueTraders24h": 31,
+          "buyRatio24h": 0.609375
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $3.2k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 43
+  },
+  {
+    "mint": "GtNQQEHRvdAwuB11yUwPi7qhhX1GdLNpqwrHAx64ij8A",
+    "symbol": "GEET",
+    "name": "QuantumlanaGenZEconomicallyExploitedTraders",
+    "decimals": 6,
+    "imageUrl": null,
+    "poolAddress": "ExAzB7NmZWAjboMz2XiQMPrd7oDLKb38ZtNpaucEVNH5",
+    "poolName": "GEET / SOL",
+    "source": "new",
+    "priceUsd": 0.000006627673596903813,
+    "fdvUsd": 6213.586515,
+    "marketCapUsd": null,
+    "reserveUsd": 11811.0689,
+    "volumeUsd": {
+      "m5": 3153.3456231652,
+      "m15": 3153.3456231652,
+      "m30": 3153.3456231652,
+      "h1": 3153.3456231652,
+      "h6": 3153.3456231652,
+      "h24": 3153.3456231652
+    },
+    "priceChangePct": {
+      "m5": 12.622,
+      "m15": 12.622,
+      "m30": 12.622,
+      "h1": 12.622,
+      "h6": 12.622,
+      "h24": 12.622
+    },
+    "transactions": {
+      "m5": {
+        "buys": 142,
+        "sells": 30,
+        "buyers": 137,
+        "sellers": 22,
+        "uniqueTraders": 138
+      },
+      "m15": {
+        "buys": 142,
+        "sells": 30,
+        "buyers": 137,
+        "sellers": 22,
+        "uniqueTraders": 138
+      },
+      "m30": {
+        "buys": 142,
+        "sells": 30,
+        "buyers": 137,
+        "sellers": 22,
+        "uniqueTraders": 138
+      },
+      "h1": {
+        "buys": 142,
+        "sells": 30,
+        "buyers": 137,
+        "sellers": 22,
+        "uniqueTraders": 138
+      },
+      "h6": {
+        "buys": 142,
+        "sells": 30,
+        "buyers": 137,
+        "sellers": 22,
+        "uniqueTraders": 138
+      },
+      "h24": {
+        "buys": 142,
+        "sells": 30,
+        "buyers": 137,
+        "sellers": 22,
+        "uniqueTraders": 138
+      }
+    },
+    "poolCreatedAt": 1796646972000,
+    "ageHours": 0.017246388888888887,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000006779218622,
+    "tokenFdvUsd": 6779.2186221984,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 44.7,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 35.7,
+        "inputs": {
+          "reserveUsd": 11811.0689
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 67.8,
+        "inputs": {
+          "volLiqRatio": 0.26698223927600656
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 56.3,
+        "inputs": {
+          "changeH1": 12.622,
+          "changeH6": 12.622,
+          "changeH24": 12.622,
+          "blended": 12.622
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 24.3,
+        "inputs": {
+          "avgShortMovePct": 12.622
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.017246388888888887
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 47.8,
+        "inputs": {
+          "uniqueTraders24h": 138,
+          "buyRatio24h": 0.8255813953488372
+        }
+      }
+    },
+    "riskFlags": [
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 44
+  },
+  {
+    "mint": "5ngNjexYpaHzfnMArFwT9yBbvV8KFtBzKjxx51m44iSc",
+    "symbol": ".ass",
+    "name": ".ass",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/8x34ey3ybhfliu5xpe5k03hghnku",
+    "poolAddress": "EG4fuvvqU3wQdCx776kNGRJh1q6GWP2mEsGXdMkDic8i",
+    "poolName": ".ass / SOL",
+    "source": "new",
+    "priceUsd": 0.00000187509742558507,
+    "fdvUsd": 1995.437333,
+    "marketCapUsd": null,
+    "reserveUsd": 1747.7509,
+    "volumeUsd": {
+      "m5": 1385.2810632124,
+      "m15": 1385.2810632124,
+      "m30": 1385.2810632124,
+      "h1": 1385.2810632124,
+      "h6": 1385.2810632124,
+      "h24": 1385.2810632124
+    },
+    "priceChangePct": {
+      "m5": -12.448,
+      "m15": -12.448,
+      "m30": -12.448,
+      "h1": -12.448,
+      "h6": -12.448,
+      "h24": -12.448
+    },
+    "transactions": {
+      "m5": {
+        "buys": 6,
+        "sells": 12,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 9
+      },
+      "m15": {
+        "buys": 6,
+        "sells": 12,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 9
+      },
+      "m30": {
+        "buys": 6,
+        "sells": 12,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 9
+      },
+      "h1": {
+        "buys": 6,
+        "sells": 12,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 9
+      },
+      "h6": {
+        "buys": 6,
+        "sells": 12,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 9
+      },
+      "h24": {
+        "buys": 6,
+        "sells": 12,
+        "buyers": 6,
+        "sellers": 6,
+        "uniqueTraders": 9
+      }
+    },
+    "poolCreatedAt": 1796646985000,
+    "ageHours": 0.013635277777777777,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000001875097426,
+    "tokenFdvUsd": 1875.0974255851,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 38.5,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 8.1,
+        "inputs": {
+          "reserveUsd": 1747.7509
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 94.8,
+        "inputs": {
+          "volLiqRatio": 0.7926078385726479
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 43.8,
+        "inputs": {
+          "changeH1": -12.448,
+          "changeH6": -12.448,
+          "changeH24": -12.448,
+          "blended": -12.448
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 25.3,
+        "inputs": {
+          "avgShortMovePct": 12.448
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.013635277777777777
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 24,
+        "inputs": {
+          "uniqueTraders24h": 9,
+          "buyRatio24h": 0.3333333333333333
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $1.7k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 45
+  },
+  {
+    "mint": "4KpM91u5iUULm39E7Vu8AXNkQYKGVxc7N3j46v7epump",
+    "symbol": "1FY",
+    "name": "1000X FOR YOUU",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/47h6q434gargh8vupsvrg4n5dci9",
+    "poolAddress": "ASbu6pcgMC6G5BmmysuuaHS178skzsvRnejpFHsWycFo",
+    "poolName": "1FY / SOL",
+    "source": "new",
+    "priceUsd": 5.2603602075533e-7,
+    "fdvUsd": 3307.073768,
+    "marketCapUsd": null,
+    "reserveUsd": 760.1436,
+    "volumeUsd": {
+      "m5": 152.8499476245,
+      "m15": 152.8499476245,
+      "m30": 152.8499476245,
+      "h1": 152.8499476245,
+      "h6": 152.8499476245,
+      "h24": 152.8499476245
+    },
+    "priceChangePct": {
+      "m5": -5.04,
+      "m15": -5.04,
+      "m30": -5.04,
+      "h1": -5.04,
+      "h6": -5.04,
+      "h24": -5.04
+    },
+    "transactions": {
+      "m5": {
+        "buys": 18,
+        "sells": 11,
+        "buyers": 4,
+        "sellers": 2,
+        "uniqueTraders": 4
+      },
+      "m15": {
+        "buys": 18,
+        "sells": 11,
+        "buyers": 4,
+        "sellers": 2,
+        "uniqueTraders": 4
+      },
+      "m30": {
+        "buys": 18,
+        "sells": 11,
+        "buyers": 4,
+        "sellers": 2,
+        "uniqueTraders": 4
+      },
+      "h1": {
+        "buys": 18,
+        "sells": 11,
+        "buyers": 4,
+        "sellers": 2,
+        "uniqueTraders": 4
+      },
+      "h6": {
+        "buys": 18,
+        "sells": 11,
+        "buyers": 4,
+        "sellers": 2,
+        "uniqueTraders": 4
+      },
+      "h24": {
+        "buys": 18,
+        "sells": 11,
+        "buyers": 4,
+        "sellers": 2,
+        "uniqueTraders": 4
+      }
+    },
+    "poolCreatedAt": 1796646987000,
+    "ageHours": 0.013079722222222222,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 3.283735296e-7,
+    "tokenFdvUsd": 656.7470592633,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 2000000000000000,
+    "holders": null,
+    "score": 36.9,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 0,
+        "inputs": {
+          "reserveUsd": 760.1436
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 59,
+        "inputs": {
+          "volLiqRatio": 0.20108035853291406
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 47.5,
+        "inputs": {
+          "changeH1": -5.04,
+          "changeH6": -5.04,
+          "changeH24": -5.04,
+          "blended": -5.04
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 69.8,
+        "inputs": {
+          "avgShortMovePct": 5.04
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.013079722222222222
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 25.7,
+        "inputs": {
+          "uniqueTraders24h": 4,
+          "buyRatio24h": 0.6206896551724138
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $760 of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet.",
+      "Thin trading: only $153 of volume in 24h."
+    ],
+    "rank": 46
+  },
+  {
+    "mint": "2viGYsgrVGMhaWaxSbS4DJt4c92K7sBcZ2RGopYipump",
+    "symbol": "squig",
+    "name": "squig",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/5gfhp8fzz7ws3zrju8fsvjsjidec",
+    "poolAddress": "C4GsLDPsCznhwYAMBJDkYbvxxnKheK9r35pQQUPXkMLn",
+    "poolName": "squig / SOL",
+    "source": "new",
+    "priceUsd": 0.0000018509970258429111,
+    "fdvUsd": 2066.004229,
+    "marketCapUsd": null,
+    "reserveUsd": 1905.9712,
+    "volumeUsd": {
+      "m5": 2158.55976473,
+      "m15": 2158.55976473,
+      "m30": 2158.55976473,
+      "h1": 2158.55976473,
+      "h6": 2158.55976473,
+      "h24": 2158.55976473
+    },
+    "priceChangePct": {
+      "m5": -22.408,
+      "m15": -22.408,
+      "m30": -22.408,
+      "h1": -22.408,
+      "h6": -22.408,
+      "h24": -22.408
+    },
+    "transactions": {
+      "m5": {
+        "buys": 44,
+        "sells": 33,
+        "buyers": 40,
+        "sellers": 24,
+        "uniqueTraders": 40
+      },
+      "m15": {
+        "buys": 44,
+        "sells": 33,
+        "buyers": 40,
+        "sellers": 24,
+        "uniqueTraders": 40
+      },
+      "m30": {
+        "buys": 44,
+        "sells": 33,
+        "buyers": 40,
+        "sellers": 24,
+        "uniqueTraders": 40
+      },
+      "h1": {
+        "buys": 44,
+        "sells": 33,
+        "buyers": 40,
+        "sellers": 24,
+        "uniqueTraders": 40
+      },
+      "h6": {
+        "buys": 44,
+        "sells": 33,
+        "buyers": 40,
+        "sellers": 24,
+        "uniqueTraders": 40
+      },
+      "h24": {
+        "buys": 44,
+        "sells": 33,
+        "buyers": 40,
+        "sellers": 24,
+        "uniqueTraders": 40
+      }
+    },
+    "poolCreatedAt": 1796646984000,
+    "ageHours": 0.013913055555555555,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000001850997026,
+    "tokenFdvUsd": 1850.9970258429,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 36.7,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 9.3,
+        "inputs": {
+          "reserveUsd": 1905.9712
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 99,
+        "inputs": {
+          "volLiqRatio": 1.1325248591007042
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 38.8,
+        "inputs": {
+          "changeH1": -22.408,
+          "changeH6": -22.408,
+          "changeH24": -22.408,
+          "blended": -22.408
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 22.408
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.013913055555555555
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 43,
+        "inputs": {
+          "uniqueTraders24h": 40,
+          "buyRatio24h": 0.5714285714285714
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $1.9k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 47
+  },
+  {
+    "mint": "9a5BQHjAVtu6WvLmQbnHs9Pku12Dp5c9gx9ciWutpump",
+    "symbol": "FIGHT",
+    "name": "FIGHT",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/crab0try5n8psq0isjoxf8nupx0l",
+    "poolAddress": "8ingAND71shMYhNiySJNtt3qwKX2FteQnnXJad7picDq",
+    "poolName": "FIGHT / SOL",
+    "source": "new",
+    "priceUsd": 0.0000052902520384565405,
+    "fdvUsd": 5273.788862,
+    "marketCapUsd": null,
+    "reserveUsd": null,
+    "volumeUsd": {
+      "m5": 1422.4243074021,
+      "m15": 1422.4243074021,
+      "m30": 1422.4243074021,
+      "h1": 1422.4243074021,
+      "h6": 1422.4243074021,
+      "h24": 1422.4243074021
+    },
+    "priceChangePct": {
+      "m5": 56.012,
+      "m15": 56.012,
+      "m30": 56.012,
+      "h1": 56.012,
+      "h6": 56.012,
+      "h24": 56.012
+    },
+    "transactions": {
+      "m5": {
+        "buys": 20,
+        "sells": 1,
+        "buyers": 12,
+        "sellers": 1,
+        "uniqueTraders": 12
+      },
+      "m15": {
+        "buys": 20,
+        "sells": 1,
+        "buyers": 12,
+        "sellers": 1,
+        "uniqueTraders": 12
+      },
+      "m30": {
+        "buys": 20,
+        "sells": 1,
+        "buyers": 12,
+        "sellers": 1,
+        "uniqueTraders": 12
+      },
+      "h1": {
+        "buys": 20,
+        "sells": 1,
+        "buyers": 12,
+        "sellers": 1,
+        "uniqueTraders": 12
+      },
+      "h6": {
+        "buys": 20,
+        "sells": 1,
+        "buyers": 12,
+        "sellers": 1,
+        "uniqueTraders": 12
+      },
+      "h24": {
+        "buys": 20,
+        "sells": 1,
+        "buyers": 12,
+        "sellers": 1,
+        "uniqueTraders": 12
+      }
+    },
+    "poolCreatedAt": 1796647014000,
+    "ageHours": 0.005579722222222222,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000005291482308,
+    "tokenFdvUsd": 5291.482308346,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 35.8,
+    "factors": {
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 78,
+        "inputs": {
+          "changeH1": 56.012,
+          "changeH6": 56.012,
+          "changeH24": 56.012,
+          "blended": 56.012
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 56.012
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.1,
+        "inputs": {
+          "ageHours": 0.005579722222222222
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 15.8,
+        "inputs": {
+          "uniqueTraders24h": 12,
+          "buyRatio24h": 0.9523809523809523
+        }
+      }
+    },
+    "riskFlags": [
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 48
+  },
+  {
+    "mint": "3pdoixmUUjxBxhhRt6QehoJdvYhdeE9q38VPYirSpump",
+    "symbol": "34%",
+    "name": "34percent",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/tw1gs6y1b40iw02v4l6krw0izx2x",
+    "poolAddress": "4gwcABMbf518wKvD33vPGm6c83Jeuk6SLXa1Nt8h72ZR",
+    "poolName": "34% / SOL",
+    "source": "new",
+    "priceUsd": 0.00000759352066221286,
+    "fdvUsd": 3498.01668,
+    "marketCapUsd": null,
+    "reserveUsd": 4229.46013053114,
+    "volumeUsd": {
+      "m5": 15.098990883,
+      "m15": 15.098990883,
+      "m30": 15.098990883,
+      "h1": 15.098990883,
+      "h6": 15.098990883,
+      "h24": 15.098990883
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 0,
+      "m30": 0,
+      "h1": 0,
+      "h6": 0,
+      "h24": 0
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m30": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      }
+    },
+    "poolCreatedAt": 1796647002000,
+    "ageHours": 0.008913055555555556,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000004977966333,
+    "tokenFdvUsd": 9955.9326668908,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 2000000000000000,
+    "holders": null,
+    "score": 34.1,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 20.9,
+        "inputs": {
+          "reserveUsd": 4229.46013053114
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 0.9,
+        "inputs": {
+          "volLiqRatio": 0.0035699570198109076
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 50,
+        "inputs": {
+          "changeH1": 0,
+          "changeH6": 0,
+          "changeH24": 0,
+          "blended": 0
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 100,
+        "inputs": {
+          "avgShortMovePct": 0
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.1,
+        "inputs": {
+          "ageHours": 0.008913055555555556
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 12,
+        "inputs": {
+          "uniqueTraders24h": 1,
+          "buyRatio24h": 1
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $4.2k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet.",
+      "Thin trading: only $15 of volume in 24h."
+    ],
+    "rank": 49
+  },
+  {
+    "mint": "28ZdYwqRsz61fU6Moc1Eue8Kpj45Noc9gnTBnovapump",
+    "symbol": ".ass",
+    "name": ".ass",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/edixjawpnczcbgplsm4i41uviqbb",
+    "poolAddress": "ELAiLyq3A9kLrwi45N8B8Fi1BMGL4d2ZDXDvu4mk4wDd",
+    "poolName": ".ass / SOL",
+    "source": "new",
+    "priceUsd": 0.0000022769199027167616,
+    "fdvUsd": 2217.11036,
+    "marketCapUsd": null,
+    "reserveUsd": 2119.1934,
+    "volumeUsd": {
+      "m5": 13426.2681308205,
+      "m15": 13426.2681308205,
+      "m30": 13426.2681308205,
+      "h1": 13426.2681308205,
+      "h6": 13426.2681308205,
+      "h24": 13426.2681308205
+    },
+    "priceChangePct": {
+      "m5": -44.514,
+      "m15": -44.514,
+      "m30": -44.514,
+      "h1": -44.514,
+      "h6": -44.514,
+      "h24": -44.514
+    },
+    "transactions": {
+      "m5": {
+        "buys": 177,
+        "sells": 156,
+        "buyers": 136,
+        "sellers": 115,
+        "uniqueTraders": 137
+      },
+      "m15": {
+        "buys": 177,
+        "sells": 156,
+        "buyers": 136,
+        "sellers": 115,
+        "uniqueTraders": 137
+      },
+      "m30": {
+        "buys": 177,
+        "sells": 156,
+        "buyers": 136,
+        "sellers": 115,
+        "uniqueTraders": 137
+      },
+      "h1": {
+        "buys": 177,
+        "sells": 156,
+        "buyers": 136,
+        "sellers": 115,
+        "uniqueTraders": 137
+      },
+      "h6": {
+        "buys": 177,
+        "sells": 156,
+        "buyers": 136,
+        "sellers": 115,
+        "uniqueTraders": 137
+      },
+      "h24": {
+        "buys": 177,
+        "sells": 156,
+        "buyers": 136,
+        "sellers": 115,
+        "uniqueTraders": 137
+      }
+    },
+    "poolCreatedAt": 1796646976000,
+    "ageHours": 0.016135277777777776,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000002419398446,
+    "tokenFdvUsd": 2419.3984460615,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 31.9,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 10.9,
+        "inputs": {
+          "reserveUsd": 2119.1934
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 76.3,
+        "inputs": {
+          "volLiqRatio": 6.335555844417267
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 27.7,
+        "inputs": {
+          "changeH1": -44.514,
+          "changeH6": -44.514,
+          "changeH24": -44.514,
+          "blended": -44.514
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 44.514
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.016135277777777776
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 58.3,
+        "inputs": {
+          "uniqueTraders24h": 137,
+          "buyRatio24h": 0.5315315315315315
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $2.1k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet."
+    ],
+    "rank": 50
+  },
+  {
+    "mint": "DfKdPepesoBvd7fHbUbiPkfCD12vbkTo41KDtk7apump",
+    "symbol": "avo",
+    "name": "Avocado$",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/7kldrbjlb1mkblwkxwu6t6t5w4od",
+    "poolAddress": "8bX5iFbfZ5CnT1AStetTQWrEEEFtAcouZRSxdvzjcZAR",
+    "poolName": "avo / SOL",
+    "source": "new",
+    "priceUsd": 0.0000017646634503274246,
+    "fdvUsd": 1764.66345,
+    "marketCapUsd": null,
+    "reserveUsd": 1399.55458245468,
+    "volumeUsd": {
+      "m5": 30.5989857007,
+      "m15": 30.5989857007,
+      "m30": 30.5989857007,
+      "h1": 30.5989857007,
+      "h6": 30.5989857007,
+      "h24": 30.5989857007
+    },
+    "priceChangePct": {
+      "m5": 0,
+      "m15": 0,
+      "m30": 0,
+      "h1": 0,
+      "h6": 0,
+      "h24": 0
+    },
+    "transactions": {
+      "m5": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m15": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "m30": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "h1": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "h6": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      },
+      "h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "uniqueTraders": 1
+      }
+    },
+    "poolCreatedAt": 1796646981000,
+    "ageHours": 0.014746388888888889,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.00000176466345,
+    "tokenFdvUsd": 1764.6634503274,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 31.9,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 4.9,
+        "inputs": {
+          "reserveUsd": 1399.55458245468
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 9.7,
+        "inputs": {
+          "volLiqRatio": 0.021863374308011916
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 50,
+        "inputs": {
+          "changeH1": 0,
+          "changeH6": 0,
+          "changeH24": 0,
+          "blended": 0
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 100,
+        "inputs": {
+          "avgShortMovePct": 0
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.014746388888888889
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 12,
+        "inputs": {
+          "uniqueTraders24h": 1,
+          "buyRatio24h": 1
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $1.4k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet.",
+      "Thin trading: only $31 of volume in 24h."
+    ],
+    "rank": 51
+  },
+  {
+    "mint": "sCa1FVpQn5LePDq4QWx2ZkNSmi85Epia3xPF1cipump",
+    "symbol": "PQCForge",
+    "name": "PQCForge",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/y5htrpm62ru05930d6e4f1kcvt0w",
+    "poolAddress": "iE4PgoGvzfzg1UHWGPqs7sg1KoxCAbRJeSbucqoEAs8",
+    "poolName": "PQCForge / PUMP",
+    "source": "new",
+    "priceUsd": 0.000003270700693603698,
+    "fdvUsd": 3354.589586,
+    "marketCapUsd": null,
+    "reserveUsd": 2625.4991,
+    "volumeUsd": {
+      "m5": 394.548070724,
+      "m15": 394.548070724,
+      "m30": 394.548070724,
+      "h1": 394.548070724,
+      "h6": 394.548070724,
+      "h24": 394.548070724
+    },
+    "priceChangePct": {
+      "m5": 18.411,
+      "m15": 18.411,
+      "m30": 18.411,
+      "h1": 18.411,
+      "h6": 18.411,
+      "h24": 18.411
+    },
+    "transactions": {
+      "m5": {
+        "buys": 8,
+        "sells": 2,
+        "buyers": 8,
+        "sellers": 2,
+        "uniqueTraders": 8
+      },
+      "m15": {
+        "buys": 8,
+        "sells": 2,
+        "buyers": 8,
+        "sellers": 2,
+        "uniqueTraders": 8
+      },
+      "m30": {
+        "buys": 8,
+        "sells": 2,
+        "buyers": 8,
+        "sellers": 2,
+        "uniqueTraders": 8
+      },
+      "h1": {
+        "buys": 8,
+        "sells": 2,
+        "buyers": 8,
+        "sellers": 2,
+        "uniqueTraders": 8
+      },
+      "h6": {
+        "buys": 8,
+        "sells": 2,
+        "buyers": 8,
+        "sellers": 2,
+        "uniqueTraders": 8
+      },
+      "h24": {
+        "buys": 8,
+        "sells": 2,
+        "buyers": 8,
+        "sellers": 2,
+        "uniqueTraders": 8
+      }
+    },
+    "poolCreatedAt": 1796646982000,
+    "ageHours": 0.014468611111111111,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000003267890522,
+    "tokenFdvUsd": 3267.8905218219,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 29.8,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 14,
+        "inputs": {
+          "reserveUsd": 2625.4991
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 50.1,
+        "inputs": {
+          "volLiqRatio": 0.15027545456938074
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 59.2,
+        "inputs": {
+          "changeH1": 18.411,
+          "changeH6": 18.411,
+          "changeH24": 18.411,
+          "blended": 18.411
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 18.411
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.014468611111111111
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 19.2,
+        "inputs": {
+          "uniqueTraders24h": 8,
+          "buyRatio24h": 0.8
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $2.6k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet.",
+      "Thin trading: only $395 of volume in 24h."
+    ],
+    "rank": 52
+  },
+  {
+    "mint": "J4y2M8mJypV3GdufsxKv27iyn7fqKDW6HztXV8LPpump",
+    "symbol": "beer",
+    "name": "beer",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/uiemgtne7d2har6bnkcuy4finj99",
+    "poolAddress": "7Y3K6KsEJhZ966GLxpWtWEmCJ6sYhmi4ZCb9L3sVixWG",
+    "poolName": "beer / SOL",
+    "source": "new",
+    "priceUsd": 0.0000028326892327164534,
+    "fdvUsd": 5665.378466,
+    "marketCapUsd": null,
+    "reserveUsd": 2216.2433,
+    "volumeUsd": {
+      "m5": 118.6829222613,
+      "m15": 118.6829222613,
+      "m30": 118.6829222613,
+      "h1": 118.6829222613,
+      "h6": 118.6829222613,
+      "h24": 118.6829222613
+    },
+    "priceChangePct": {
+      "m5": 60.606,
+      "m15": 60.606,
+      "m30": 60.606,
+      "h1": 60.606,
+      "h6": 60.606,
+      "h24": 60.606
+    },
+    "transactions": {
+      "m5": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "uniqueTraders": 2
+      },
+      "m15": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "uniqueTraders": 2
+      },
+      "m30": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "uniqueTraders": 2
+      },
+      "h1": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "uniqueTraders": 2
+      },
+      "h6": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "uniqueTraders": 2
+      },
+      "h24": {
+        "buys": 6,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "uniqueTraders": 2
+      }
+    },
+    "poolCreatedAt": 1796646989000,
+    "ageHours": 0.012524166666666666,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000002832689233,
+    "tokenFdvUsd": 5665.3784654329,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 2000000000000000,
+    "holders": null,
+    "score": 28.3,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 11.5,
+        "inputs": {
+          "reserveUsd": 2216.2433
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 23.5,
+        "inputs": {
+          "volLiqRatio": 0.05355139585139412
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 80.3,
+        "inputs": {
+          "changeH1": 60.606,
+          "changeH6": 60.606,
+          "changeH24": 60.606,
+          "blended": 60.606
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 60.606
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.012524166666666666
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 21,
+        "inputs": {
+          "uniqueTraders24h": 2,
+          "buyRatio24h": 0.75
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $2.2k of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet.",
+      "Thin trading: only $119 of volume in 24h."
+    ],
+    "rank": 53
+  },
+  {
+    "mint": "8nxCRtCKXuaxGhDVH3fNyjGBoVVfLiSu3TrG7Lw2pump",
+    "symbol": "FERSPE",
+    "name": "Feral Specter",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/heh0lh0az67vsy9ftfjl2pc471b5",
+    "poolAddress": "HyPYbuPPGJzJykNBVYyWnTp3RHq5j1yUxwicFiBBzedt",
+    "poolName": "FERSPE / SOL",
+    "source": "new",
+    "priceUsd": 1.0007550154443727e-7,
+    "fdvUsd": 262.9996538,
+    "marketCapUsd": null,
+    "reserveUsd": 327.2502,
+    "volumeUsd": {
+      "m5": 319.412465867,
+      "m15": 319.412465867,
+      "m30": 319.412465867,
+      "h1": 319.412465867,
+      "h6": 319.412465867,
+      "h24": 319.412465867
+    },
+    "priceChangePct": {
+      "m5": -92.54,
+      "m15": -92.54,
+      "m30": -92.54,
+      "h1": -92.54,
+      "h6": -92.54,
+      "h24": -92.54
+    },
+    "transactions": {
+      "m5": {
+        "buys": 31,
+        "sells": 35,
+        "buyers": 11,
+        "sellers": 9,
+        "uniqueTraders": 11
+      },
+      "m15": {
+        "buys": 31,
+        "sells": 35,
+        "buyers": 11,
+        "sellers": 9,
+        "uniqueTraders": 11
+      },
+      "m30": {
+        "buys": 31,
+        "sells": 35,
+        "buyers": 11,
+        "sellers": 9,
+        "uniqueTraders": 11
+      },
+      "h1": {
+        "buys": 31,
+        "sells": 35,
+        "buyers": 11,
+        "sellers": 9,
+        "uniqueTraders": 11
+      },
+      "h6": {
+        "buys": 31,
+        "sells": 35,
+        "buyers": 11,
+        "sellers": 9,
+        "uniqueTraders": 11
+      },
+      "h24": {
+        "buys": 31,
+        "sells": 35,
+        "buyers": 11,
+        "sellers": 9,
+        "uniqueTraders": 11
+      }
+    },
+    "poolCreatedAt": 1796646979000,
+    "ageHours": 0.015301944444444444,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 9.891357417e-8,
+    "tokenFdvUsd": 197.8271483357,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 2000000000000000,
+    "holders": null,
+    "score": 25.8,
+    "factors": {
+      "liquidity": {
+        "label": "Liquidity depth",
+        "weight": 25,
+        "score": 0,
+        "inputs": {
+          "reserveUsd": 327.2502
+        }
+      },
+      "turnover": {
+        "label": "Turnover (volume / liquidity)",
+        "weight": 20,
+        "score": 97.6,
+        "inputs": {
+          "volLiqRatio": 0.9760497193492929
+        }
+      },
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 3.7,
+        "inputs": {
+          "changeH1": -92.54,
+          "changeH6": -92.54,
+          "changeH24": -92.54,
+          "blended": -92.54
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 92.54
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.2,
+        "inputs": {
+          "ageHours": 0.015301944444444444
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 30,
+        "inputs": {
+          "uniqueTraders24h": 11,
+          "buyRatio24h": 0.4696969696969697
+        }
+      }
+    },
+    "riskFlags": [
+      "Shallow pool: $327 of reserve liquidity.",
+      "Pool is less than 1 hour old — no track record yet.",
+      "Thin trading: only $319 of volume in 24h.",
+      "Price is down 92.5% in 24h."
+    ],
+    "rank": 54
+  },
+  {
+    "mint": "cqufCfN7B83tQd3YeCtuchKJkVvL6FzZs18EBvXpump",
+    "symbol": "LI",
+    "name": "laser inu",
+    "decimals": 6,
+    "imageUrl": "https://assets.geckoterminal.com/05lira0dyna0asz0fgxz2sgzb9xa",
+    "poolAddress": "E2GDqHTskeaZLQSoYQFBTxY2epoUDH4PrGRo5fzHVtF6",
+    "poolName": "LI / SOL",
+    "source": "new",
+    "priceUsd": 0.0000017424754637135944,
+    "fdvUsd": 1779.844511,
+    "marketCapUsd": null,
+    "reserveUsd": null,
+    "volumeUsd": {
+      "m5": 865.7962982205,
+      "m15": 865.7962982205,
+      "m30": 865.7962982205,
+      "h1": 865.7962982205,
+      "h6": 865.7962982205,
+      "h24": 865.7962982205
+    },
+    "priceChangePct": {
+      "m5": -25.377,
+      "m15": -25.377,
+      "m30": -25.377,
+      "h1": -25.377,
+      "h6": -25.377,
+      "h24": -25.377
+    },
+    "transactions": {
+      "m5": {
+        "buys": 8,
+        "sells": 14,
+        "buyers": 8,
+        "sellers": 8,
+        "uniqueTraders": 8
+      },
+      "m15": {
+        "buys": 8,
+        "sells": 14,
+        "buyers": 8,
+        "sellers": 8,
+        "uniqueTraders": 8
+      },
+      "m30": {
+        "buys": 8,
+        "sells": 14,
+        "buyers": 8,
+        "sellers": 8,
+        "uniqueTraders": 8
+      },
+      "h1": {
+        "buys": 8,
+        "sells": 14,
+        "buyers": 8,
+        "sellers": 8,
+        "uniqueTraders": 8
+      },
+      "h6": {
+        "buys": 8,
+        "sells": 14,
+        "buyers": 8,
+        "sellers": 8,
+        "uniqueTraders": 8
+      },
+      "h24": {
+        "buys": 8,
+        "sells": 14,
+        "buyers": 8,
+        "sellers": 8,
+        "uniqueTraders": 8
+      }
+    },
+    "poolCreatedAt": 1796647014000,
+    "ageHours": 0.005579722222222222,
+    "sources": [
+      "new"
+    ],
+    "tokenPriceUsd": 0.000001742475464,
+    "tokenFdvUsd": 1742.4754637136,
+    "tokenMarketCapUsd": null,
+    "tokenVolumeUsd": {
+      "m5": null,
+      "m15": null,
+      "m30": null,
+      "h1": null,
+      "h6": null,
+      "h24": null
+    },
+    "totalSupply": 1000000000000000,
+    "holders": null,
+    "score": 22.7,
+    "factors": {
+      "momentum": {
+        "label": "Price momentum",
+        "weight": 20,
+        "score": 37.3,
+        "inputs": {
+          "changeH1": -25.377,
+          "changeH6": -25.377,
+          "changeH24": -25.377,
+          "blended": -25.377
+        }
+      },
+      "stability": {
+        "label": "Short-window stability",
+        "weight": 15,
+        "score": 0,
+        "inputs": {
+          "avgShortMovePct": 25.377
+        }
+      },
+      "poolAge": {
+        "label": "Pool age",
+        "weight": 10,
+        "score": 25.1,
+        "inputs": {
+          "ageHours": 0.005579722222222222
+        }
+      },
+      "breadth": {
+        "label": "Trader breadth & balance",
+        "weight": 10,
+        "score": 25.1,
+        "inputs": {
+          "uniqueTraders24h": 8,
+          "buyRatio24h": 0.36363636363636365
+        }
+      }
+    },
+    "riskFlags": [
+      "Pool is less than 1 hour old — no track record yet.",
+      "Thin trading: only $866 of volume in 24h."
+    ],
+    "rank": 55
+  }
+]
